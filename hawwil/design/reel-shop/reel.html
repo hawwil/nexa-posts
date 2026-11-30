@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:84px;right:84px;top:300px;text-align:center}
+.cap .k{font-size:44px;font-weight:700;color:#8fa1ba}
+.chipb{position:absolute;top:250px;right:84px;opacity:.9;font-size:44px}
+.chipb .chev{width:60px;height:60px}
+.rcpt{margin:60px auto 0;width:760px;background:#f5f7fa;color:#14202e;border-radius:30px;padding:34px 48px;text-align:right}
+.rl{display:flex;justify-content:space-between;font-size:38px;font-weight:600;padding:8px 0}
+.rl.tot{border-top:3px dashed #c3ccd8;margin-top:12px;padding-top:20px;font-size:54px;font-weight:900}
+.bill{margin:50px auto 0;display:inline-flex;align-items:center;gap:26px;background:#16263d;border-radius:30px;padding:24px 40px;font-size:44px;font-weight:800}
+.bill b{background:#3d7a4f;color:#fff;border-radius:14px;padding:4px 24px;font-size:48px}
+.lost{margin-top:50px;font-size:80px;font-weight:900;line-height:1.3}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:10px solid #23385a;box-shadow:0 40px 90px rgba(0,0,0,.5);background:#fff}
+.phone img{display:block;width:100%}
+.ring{position:absolute;border:7px solid #ffc20e;border-radius:26px;opacity:0;box-shadow:0 0 0 9999px rgba(15,28,46,0)}
+.row{display:flex;justify-content:center;gap:20px;margin-top:50px;flex-wrap:wrap}
+.disc{margin-top:50px;font-size:28px;color:#8fa1ba;font-weight:500;line-height:1.5}
+.stepn{display:inline-flex;width:84px;height:84px;border-radius:50%;background:#ffc20e;color:#0f1c2e;font-weight:900;font-size:48px;align-items:center;justify-content:center;margin-bottom:16px}
+</style></head><body><div class="bg"></div>
+<div class="chip chipb" id="brand"><img class="chev" src="../chev.svg">حوّل</div>
+<!-- S1 hook 0-3.4 -->
+<div class="sc" id="s1"><div class="cap" style="top:380px">
+<div class="h" style="font-size:96px">الحساب <span class="y">20 شيكل</span>...</div>
+<div class="rcpt" id="rc">
+<div class="rl"><span>خبز</span><span>5</span></div>
+<div class="rl"><span>رز</span><span>9</span></div>
+<div class="rl"><span>معلبات</span><span>6</span></div>
+<div class="rl tot"><span>المجموع</span><span>20 ₪</span></div></div>
+<div class="bill" id="bl">ومعك بس ورقة <b>100</b></div>
+<div class="lost" id="l1">والمحل <span class="y">ما معه فكة</span> 😕</div></div></div>
+<!-- S2 step1 3.4-7.4 -->
+<div class="sc" id="s2"><div class="cap" style="top:300px"><div class="stepn">1</div>
+<div class="h" style="font-size:70px">افتح حوّل واختار <span class="y">تاجر</span></div></div>
+<div class="phone" id="p1" style="top:600px;height:900px"><img src="../../assets/shot1_home.png">
+<div class="ring" id="r1" style="left:22px;top:346px;width:300px;height:100px"></div></div>
+</div>
+<!-- S3 step2 7.4-11 -->
+<div class="sc" id="s3"><div class="cap" style="top:300px"><div class="stepn">2</div>
+<div class="h" style="font-size:70px">اكتب رقم المحل والمبلغ<br>واكبس <span class="y">تابع</span></div></div>
+<div class="phone" id="p2" style="top:660px;height:900px"><img src="../../assets/shot2_form.png">
+<div class="ring" id="r2" style="left:16px;top:780px;width:592px;height:110px"></div></div>
+</div>
+<!-- S4 step3 11-14 -->
+<div class="sc" id="s4"><div class="cap" style="top:300px"><div class="stepn">3</div>
+<div class="h" style="font-size:70px">الكود بيجهز <span class="y">لحاله</span><br>تأكّد وكمّل الدفع</div></div>
+<div class="phone" id="p3" style="top:660px;height:600px"><img src="../../assets/shot3_code.png"></div>
+<div class="tag" id="t3" style="position:absolute;top:1350px;left:50%;transform:translateX(-50%);opacity:0;white-space:nowrap;font-size:34px">📶 وبيشتغل بدون إنترنت</div>
+</div>
+<!-- S5 end 14-17 -->
+<div class="sc" id="s5"><div class="cap" style="top:500px">
+<div class="chip" style="justify-content:center;font-size:150px;gap:34px"><img class="chev" style="width:180px;height:180px" src="../chev.svg">حوّل</div>
+<div class="h" style="font-size:78px;margin-top:50px">ادفع للمحل<br><span class="y">بدون ما تدوّر على فكة</span></div>
+<div class="row"><div class="tag">مجاني</div><div class="tag">جوال باي وبال باي</div><div class="tag">بدون إنترنت</div></div>
+<div style="margin-top:56px"><span class="btn" style="font-size:44px;padding:20px 48px">🔗 الرابط بالبايو</span></div>
+<div class="disc">حوّل أداة مساعدة وليست جهة مالية</div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.35), o=1-ease((t-(b-.3))/.3); const v=Math.min(i,o);
+ el.style.opacity=v; el.style.transform=`translateY(${(1-i)*60}px) scale(${.96+.04*i})`;}
+function up(id,t,a){const e=ease((t-a)/.4);$(id).style.opacity=e;$(id).style.transform=`translateY(${(1-e)*50}px)`;}
+function ring(id,t,a){const e=ease((t-a)/.3);const p=.5+.5*Math.sin((t-a)*7);$(id).style.opacity=e*(.75+.25*p);$(id).style.transform=`scale(${1.15-.15*e})`;}
+function setT(t){
+ show($('s1'),t,0,3.4); show($('s2'),t,3.4,7.4); show($('s3'),t,7.4,11); show($('s4'),t,11,14);
+ up('rc',t,.3); up('bl',t,1.1);
+ const l=ease((t-1.9)/.35); $('l1').style.opacity=l; $('l1').style.transform=`scale(${1+.25*(1-l)})`;
+ up('p1',t,3.6); ring('r1',t,4.8);
+ up('p2',t,7.6); ring('r2',t,8.8);
+ up('p3',t,11.2);
+ const e3=ease((t-12.2)/.35); $('t3').style.opacity=e3; $('t3').style.transform=`translateX(-50%) scale(${.85+.15*e3})`;
+ const e=ease((t-14)/.5); $('s5').style.opacity=e; $('s5').style.transform=`scale(${.9+.1*e})`;
+ $('brand').style.opacity=(t>0.3&&t<3.2)?.9:0;
+}
+setT(0);
+</script></body></html>
