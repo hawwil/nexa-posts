@@ -1,0 +1,102 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:84px;right:84px;top:300px;text-align:center}
+.chipb{position:absolute;top:250px;right:84px;opacity:.9;font-size:44px}
+.chipb .chev{width:60px;height:60px}
+.note{position:absolute;background:#f6efd2;color:#3a3324;border-radius:14px;padding:26px 34px;font-size:46px;font-weight:800;box-shadow:0 20px 50px rgba(0,0,0,.45);opacity:0;white-space:nowrap}
+.bub{position:absolute;background:#1d3150;border-radius:30px 30px 30px 8px;padding:24px 34px;font-size:38px;font-weight:700;color:#c7d2e2;opacity:0;white-space:nowrap}
+.lost{position:absolute;left:84px;right:84px;top:1260px;text-align:center;font-size:72px;font-weight:900;line-height:1.3;opacity:0}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:10px solid #23385a;box-shadow:0 40px 90px rgba(0,0,0,.5);background:#f3f5f8}
+.phone img{display:block;width:100%;position:relative}
+.ring{position:absolute;border:7px solid #ffc20e;border-radius:26px;opacity:0}
+.row{display:flex;justify-content:center;gap:20px;margin-top:50px;flex-wrap:wrap}
+.disc{margin-top:50px;font-size:28px;color:#8fa1ba;font-weight:500;line-height:1.5}
+.stepn{display:inline-flex;width:84px;height:84px;border-radius:50%;background:#ffc20e;color:#0f1c2e;font-weight:900;font-size:48px;align-items:center;justify-content:center;margin-bottom:16px}
+.list{position:absolute;left:110px;right:110px;top:690px}
+.lh{font-size:40px;font-weight:800;color:#ffc20e;margin-bottom:24px;text-align:right}
+.it{background:#16263d;border-radius:30px;padding:26px 32px;display:flex;align-items:center;gap:26px;margin-bottom:22px;border:4px solid transparent;opacity:0}
+.av{flex:none;width:90px;height:90px;border-radius:50%;background:#23385a;display:flex;align-items:center;justify-content:center;font-size:46px}
+.nm{font-size:42px;font-weight:800;line-height:1.3}
+.mt{font-size:28px;color:#8fa1ba;font-weight:600;line-height:1.4}
+.am{margin-right:auto;font-size:46px;font-weight:900;color:#ffc20e;white-space:nowrap}
+.it.on{border-color:#ffc20e;background:#1d3150}
+.ok{position:absolute;left:50%;top:1420px;transform:translateX(-50%);background:#ffc20e;color:#0f1c2e;border-radius:26px;padding:18px 40px;font-size:40px;font-weight:900;white-space:nowrap;opacity:0}
+.chips{display:flex;gap:18px;justify-content:flex-start;margin-bottom:30px}
+.fc{border:3px solid #2a3c58;border-radius:40px;padding:10px 30px;font-size:34px;font-weight:700;color:#c7d2e2;transition:none}
+.fc.sel{background:#ffc20e;border-color:#ffc20e;color:#0f1c2e}
+.tapdot{position:absolute;width:100px;height:100px;border-radius:50%;background:rgba(255,194,14,.35);border:4px solid #ffc20e;opacity:0}
+.shop{position:absolute;left:110px;right:110px;top:700px;background:#16263d;border-radius:40px;padding:44px 40px;opacity:0}
+.sh{display:flex;align-items:center;gap:30px}
+.logo{flex:none;width:130px;height:130px;border-radius:50%;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.logo img{width:100%}
+.acts{display:flex;flex-direction:column;gap:22px;margin-top:40px}
+.act{border-radius:26px;padding:22px 30px;font-size:40px;font-weight:800;display:flex;align-items:center;gap:20px;opacity:0;border:4px solid transparent}
+.act .ic{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:34px}
+.cat{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:40px}
+</style></head><body><div class="bg"></div>
+<div class="chip chipb" id="brand"><img class="chev" src="../chev.svg">حوّل</div>
+<!-- S1 hook 0-3.4 -->
+<div class="sc" id="s1"><div class="cap" style="top:400px">
+<div class="h" style="font-size:80px">بدك تطلب أكل…<br><span class="y">بس الرقم مين معه؟</span> 🤔</div></div>
+<div class="bub" id="b1" style="right:110px;top:800px;border-radius:30px 30px 8px 30px">حدا معه رقم مطعم بيوصّل؟</div>
+<div class="note" id="n1" style="left:120px;top:930px">الصفحة ما فتحت… النت ضعيف 📶</div>
+<div class="bub" id="b2" style="right:160px;top:1070px;border-radius:30px 30px 8px 30px">ولا صيدلية فاتحة قريبة؟</div>
+<div class="lost" id="l1" style="top:1240px">الأرقام <span class="y">كلها عندك</span><br>بمكان واحد 👇</div></div>
+<!-- S2 3.4-7.6 -->
+<div class="sc" id="s2"><div class="cap" style="top:300px"><div class="stepn">1</div>
+<div class="h" style="font-size:66px">افتح <span class="y">«الدليل»</span><br>واختار التصنيف</div></div>
+<div class="phone" id="p1" style="top:690px;height:640px"><img src="../../assets/shot4_dir.png">
+<div class="ring" id="r0" style="left:30px;top:124px;width:190px;height:86px"></div>
+<div class="ring" id="r1" style="left:318px;top:336px;width:278px;height:286px"></div></div>
+<div class="tapdot" id="tap0" style="left:610px;top:1110px"></div>
+<div class="tag" id="t2" style="position:absolute;top:1390px;left:50%;transform:translateX(-50%);opacity:0;white-space:nowrap;font-size:34px">🍽️ مطاعم · 💊 صيدليات · 🚕 تاكسي · 🛒 سوبرماركت</div>
+</div>
+<!-- S3 7.6-11.4 -->
+<div class="sc" id="s3"><div class="cap" style="top:300px"><div class="stepn">2</div>
+<div class="h" style="font-size:66px">دوّر <span class="y">بالاسم</span><br>واختار المحل</div></div>
+<div class="phone" id="p2" style="top:690px;height:700px"><img src="../../assets/shot5_list.png" style="top:-264px">
+<div class="ring" id="r2" style="left:24px;top:72px;width:572px;height:90px"></div>
+<div class="ring" id="r3" style="left:318px;top:184px;width:278px;height:248px"></div></div>
+<div class="tapdot" id="tap1" style="left:610px;top:960px"></div>
+</div>
+<!-- S4 11.4-14 -->
+<div class="sc" id="s4"><div class="cap" style="top:300px"><div class="stepn">3</div>
+<div class="h" style="font-size:66px">تواصل معهم <span class="y">مباشرة</span></div></div>
+<div class="shop" id="shop"><div class="sh"><div class="logo"><img src="snounu.png"></div><div><div class="nm" style="font-size:52px">Snounu</div><div class="mt" style="font-size:32px">مطاعم · غزة</div></div></div>
+<div class="acts">
+<div class="act" id="a1" style="background:#1f7a4a"><div class="ic" style="background:rgba(255,255,255,.18)">💬</div>واتساب</div>
+<div class="act" id="a2" style="background:#23385a"><div class="ic" style="background:rgba(255,255,255,.12)">📞</div>اتصال</div>
+<div class="act" id="a3" style="background:#23385a"><div class="ic" style="background:rgba(255,255,255,.12)">📷</div>إنستغرام</div>
+</div></div>
+<div class="tag" id="t3" style="position:absolute;top:1420px;left:50%;transform:translateX(-50%);opacity:0;white-space:nowrap;font-size:34px">بدون ما تدوّر بالجروبات ✅</div>
+</div>
+<!-- S5 end 14-17 -->
+<div class="sc" id="s5"><div class="cap" style="top:430px">
+<div class="chip" style="justify-content:center;font-size:150px;gap:34px"><img class="chev" style="width:180px;height:180px" src="../chev.svg">حوّل</div>
+<div class="h" style="font-size:76px;margin-top:50px">أكتر من 75 محل بغزة<br><span class="y">بمكان واحد</span></div>
+<div class="cat"><div class="tag">مطاعم</div><div class="tag">صيدليات</div><div class="tag">تاكسي</div><div class="tag">توصيل</div><div class="tag">حلويات</div></div>
+<div style="margin-top:56px"><span class="btn" style="font-size:44px;padding:20px 48px">🔗 الرابط بالبايو</span></div>
+<div class="disc">مجاني وبدون إعلانات</div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.35), o=1-ease((t-(b-.3))/.3); const v=Math.min(i,o);
+ el.style.opacity=v; el.style.transform=`translateY(${(1-i)*60}px) scale(${.96+.04*i})`;}
+function up(id,t,a,extra=''){const e=ease((t-a)/.4);$(id).style.opacity=e;$(id).style.transform=`translateY(${(1-e)*50}px) ${extra}`;}
+function ring(id,t,a,b){const e=ease((t-a)/.3)*(b?1-ease((t-b)/.25):1);const p=.5+.5*Math.sin((t-a)*7);$(id).style.opacity=e*(.75+.25*p);$(id).style.transform=`scale(${1.15-.15*ease((t-a)/.3)})`;}
+function tap(id,t,a){const tp=t-a; $(id).style.opacity=(tp>0&&tp<.8)?(1-tp/.8):0; $(id).style.transform=`scale(${.6+tp})`;}
+function ctag(id,t,a){const e=ease((t-a)/.35); $(id).style.opacity=e; $(id).style.transform=`translateX(-50%) translateY(${(1-e)*30}px)`;}
+function setT(t){
+ show($('s1'),t,0,3.4); show($('s2'),t,3.4,7.6); show($('s3'),t,7.6,11.4); show($('s4'),t,11.4,14);
+ up('b1',t,.5); up('n1',t,.9,'rotate(-3deg)'); up('b2',t,1.3);
+ const l=ease((t-2.0)/.35); $('l1').style.opacity=l; $('l1').style.transform=`scale(${1+.25*(1-l)})`;
+ up('p1',t,3.6); ring('r0',t,4.2,5.0); ring('r1',t,5.1); tap('tap0',t,5.9); ctag('t2',t,6.2);
+ up('p2',t,7.8); ring('r2',t,8.4,9.4); ring('r3',t,9.5); tap('tap1',t,10.3);
+ up('shop',t,11.5); ['a1','a2','a3'].forEach((f,i)=>up(f,t,11.8+i*.2));
+ $('a1').style.borderColor=t>12.8?'#ffc20e':'transparent'; ctag('t3',t,13.0);
+ const e=ease((t-14)/.5); $('s5').style.opacity=e; $('s5').style.transform=`scale(${.9+.1*e})`;
+ $('brand').style.opacity=(t>0.3&&t<3.2)?.9:0;
+}
+setT(0);
+</script></body></html>
