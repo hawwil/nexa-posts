@@ -1,0 +1,92 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:84px;right:84px;top:300px;text-align:center}
+.chipb{position:absolute;top:250px;right:84px;opacity:.9;font-size:44px}
+.chipb .chev{width:60px;height:60px}
+.bat{position:absolute;left:50%;top:820px;width:420px;height:210px;margin-left:-220px;border:14px solid #c7d2e2;border-radius:40px;padding:14px}
+.bat:after{content:'';position:absolute;left:-46px;top:50px;width:30px;height:80px;background:#c7d2e2;border-radius:10px 0 0 10px}
+.lvl{position:absolute;right:14px;top:14px;bottom:14px;border-radius:20px;background:#ffc20e}
+.pct{position:absolute;left:0;right:0;top:1100px;text-align:center;font-size:120px;font-weight:900;line-height:1}
+.lost{position:absolute;left:84px;right:84px;top:1290px;text-align:center;font-size:62px;font-weight:900;line-height:1.35;opacity:0}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:10px solid #23385a;box-shadow:0 40px 90px rgba(0,0,0,.5);background:#0b111b}
+.phone img{display:block;width:100%;position:absolute;left:0;top:0}
+.ring{position:absolute;border:7px solid #ffc20e;border-radius:22px;opacity:0}
+.stepn{display:inline-flex;width:84px;height:84px;border-radius:50%;background:#ffc20e;color:#0f1c2e;font-weight:900;font-size:48px;align-items:center;justify-content:center;margin-bottom:16px}
+.tg{position:absolute;left:150px;right:150px;top:700px;background:#16263d;border-radius:36px;padding:16px 40px}
+.trow{display:flex;align-items:center;justify-content:space-between;padding:22px 0;font-size:42px;font-weight:800}
+.trow+.trow{border-top:2px solid #23385a}
+.sw{width:130px;height:70px;border-radius:40px;background:#3a8f5c;position:relative}
+.sw i{position:absolute;top:7px;width:56px;height:56px;border-radius:50%;background:#fff}
+.tag2{position:absolute;left:50%;transform:translateX(-50%);opacity:0;white-space:nowrap;font-size:36px}
+.list{position:absolute;left:100px;right:100px;top:700px}
+.it{background:#16263d;border-radius:30px;padding:28px 32px;display:flex;align-items:center;gap:28px;margin-bottom:24px;opacity:0}
+.av{flex:none;width:96px;height:96px;border-radius:50%;background:#23385a;display:flex;align-items:center;justify-content:center;font-size:50px}
+.nm{font-size:44px;font-weight:800;line-height:1.3}
+.mt{font-size:30px;color:#8fa1ba;font-weight:600;line-height:1.4}
+.row{display:flex;justify-content:center;gap:20px;margin-top:50px;flex-wrap:wrap}
+.disc{margin-top:50px;font-size:28px;color:#8fa1ba;font-weight:500;line-height:1.5}
+.tapdot{position:absolute;width:100px;height:100px;border-radius:50%;background:rgba(255,194,14,.35);border:4px solid #ffc20e;opacity:0}
+
+.big{position:absolute;left:0;right:0;top:860px;display:flex;justify-content:center;gap:40px}
+.bn{width:200px;height:200px;border-radius:50%;background:#16263d;border:6px solid #ffc20e;color:#ffc20e;font-size:120px;font-weight:900;display:flex;align-items:center;justify-content:center;opacity:0}
+.ph{position:absolute;left:50%;top:1200px;font-size:150px;opacity:0}
+.vc{position:absolute;left:120px;right:120px;top:720px}
+.vr{background:#16263d;border-radius:30px;padding:30px 34px;display:flex;align-items:center;gap:26px;margin-bottom:26px;opacity:0;font-size:42px;font-weight:800;line-height:1.35}
+.vr .ic{flex:none;width:90px;height:90px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:48px}
+.vr small{display:block;font-size:30px;color:#8fa1ba;font-weight:600}
+</style></head><body><div class="bg"></div>
+<div class="chip chipb" id="brand"><img class="chev" src="../chev.svg">حوّل</div>
+<!-- S1 hook 0-3.4 -->
+<div class="sc" id="s1"><div class="cap" style="top:420px">
+<div class="h" style="font-size:84px"><span class="y">3 أشياء</span> لازم تكون<br>على جوالك هالأيام 📱</div></div>
+<div class="big"><div class="bn" id="b1">1</div><div class="bn" id="b2">2</div><div class="bn" id="b3">3</div></div>
+<div class="lost" id="l1" style="top:1200px">خصوصاً لما النت ضعيف<br>والكاش قليل</div></div>
+<!-- S2 3.4-7 -->
+<div class="sc" id="s2"><div class="cap" style="top:300px"><div class="stepn">1</div>
+<div class="h" style="font-size:66px">أرقام المحلات والصيدليات<br><span class="y">بمكان واحد</span></div></div>
+<div class="phone" id="p1" style="top:720px;height:540px;background:#f3f5f8"><img src="../../assets/shot4_dir.png" style="top:-110px"></div>
+<div class="tag tag2" id="t2" style="top:1300px;font-size:38px">«الدليل»: أكتر من 75 محل بغزة 📍</div>
+</div>
+<!-- S3 7-10.6 -->
+<div class="sc" id="s3"><div class="cap" style="top:300px"><div class="stepn">2</div>
+<div class="h" style="font-size:66px">طريقة تدفع فيها<br><span class="y">بدون كاش وبدون نت</span></div></div>
+<div class="phone" id="p2" style="top:720px;height:525px;background:#f3f5f8"><img src="../../assets/shot2_form.png" style="top:-370px"></div>
+<div class="tag tag2" id="t3" style="top:1300px;font-size:38px">جوال باي وبال باي… الكود جاهز ✅</div>
+</div>
+<!-- S4 10.6-14 -->
+<div class="sc" id="s4"><div class="cap" style="top:300px"><div class="stepn">3</div>
+<div class="h" style="font-size:66px">روابط المساعدات<br><span class="y">من مصدر موثوق</span></div></div>
+<div class="vc">
+<div class="vr" id="v1"><div class="ic" style="background:#3a8f5c">✓</div><div>روابط تسجيل متأكدين منها<small>بقسم «روابط المساعدات» بحوّل</small></div></div>
+<div class="vr" id="v2"><div class="ic" style="background:#e5484d">✕</div><div>مش من أي رسالة بالجروبات<small>ولا رابط بيطلب منك نقود</small></div></div>
+</div>
+<div class="tag tag2" id="t4" style="top:1290px;font-size:34px;background:transparent;color:#c7d2e2">وقريباً: أرقام التواصل مع المؤسسات</div>
+</div>
+<!-- S5 end 14-17 -->
+<div class="sc" id="s5"><div class="cap" style="top:470px">
+<div class="chip" style="justify-content:center;font-size:150px;gap:34px"><img class="chev" style="width:180px;height:180px" src="../chev.svg">حوّل</div>
+<div class="h" style="font-size:76px;margin-top:50px">التلاتة بتطبيق واحد<br><span class="y">ومجاني</span></div>
+<div class="row"><div class="tag">مجاني</div><div class="tag">بدون إنترنت</div><div class="tag">بدون إعلانات</div></div>
+<div style="margin-top:56px"><span class="btn" style="font-size:44px;padding:20px 48px">🔗 الرابط بالبايو</span></div>
+<div class="disc">حوّل أداة مساعدة وليست جهة مالية</div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.35), o=1-ease((t-(b-.3))/.3); const v=Math.min(i,o);
+ el.style.opacity=v; el.style.transform=`translateY(${(1-i)*60}px) scale(${.96+.04*i})`;}
+function up(id,t,a){const e=ease((t-a)/.4);$(id).style.opacity=e;$(id).style.transform=`translateY(${(1-e)*50}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e;$(id).style.transform=`scale(${.4+.6*e+.12*Math.sin(cl((t-a)/.5)*Math.PI)})`;}
+function tagIn(id,t,a){const e=ease((t-a)/.35); $(id).style.opacity=e; $(id).style.transform=`translateX(-50%) translateY(${(1-e)*30}px)`;}
+function setT(t){
+ show($('s1'),t,0,3.4); show($('s2'),t,3.4,7.0); show($('s3'),t,7.0,10.6); show($('s4'),t,10.6,14);
+ pop('b1',t,.5); pop('b2',t,.9); pop('b3',t,1.3);
+ const l=ease((t-2.0)/.35); $('l1').style.opacity=l; $('l1').style.transform=`scale(${1+.2*(1-l)})`;
+ up('p1',t,3.6); tagIn('t2',t,5.0);
+ up('p2',t,7.2); tagIn('t3',t,8.4);
+ up('v1',t,10.9); up('v2',t,11.4); tagIn('t4',t,12.2);
+ const e=ease((t-14)/.5); $('s5').style.opacity=e; $('s5').style.transform=`scale(${.9+.1*e})`;
+ $('brand').style.opacity=(t>0.3&&t<3.2)?.9:0;
+}
+setT(0);
+</script></body></html>
