@@ -1,0 +1,98 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:84px;right:84px;top:300px;text-align:center}
+.chipb{position:absolute;top:250px;right:84px;opacity:.9;font-size:44px}
+.chipb .chev{width:60px;height:60px}
+.stepn{display:inline-flex;width:84px;height:84px;border-radius:50%;background:#ffc20e;color:#0f1c2e;font-weight:900;font-size:48px;align-items:center;justify-content:center;margin-bottom:16px}
+.tag2{position:absolute;left:50%;transform:translateX(-50%);opacity:0;white-space:nowrap}
+.form{position:absolute;left:150px;right:150px;top:800px;background:#16263d;border-radius:40px;padding:40px 44px}
+.fh{font-size:36px;font-weight:800;margin-bottom:24px}
+.fl{font-size:28px;color:#8fa1ba;font-weight:600;margin-top:18px}
+.fi{height:66px;border-radius:18px;background:#23385a;margin-top:8px;position:relative;overflow:hidden}
+.fi i{position:absolute;right:22px;top:20px;width:4px;height:28px;background:#ffc20e}
+.idc{position:absolute;left:150px;right:150px;top:740px;background:#16263d;border-radius:36px;padding:36px 40px;opacity:0}
+.idr{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:2px solid #23385a;font-size:38px;font-weight:800}
+.idr:last-child{border:0}
+.dg{direction:ltr;color:#ffc20e;letter-spacing:6px;font-weight:900}
+.big{position:absolute;left:0;right:0;text-align:center;font-size:200px;line-height:1;opacity:0}
+.xrow{position:absolute;left:120px;right:120px;display:flex;flex-direction:column;gap:22px}
+.xi{background:#16263d;border-radius:30px;padding:24px 32px;display:flex;align-items:center;gap:24px;font-size:38px;font-weight:800;opacity:0}
+.xi b{flex:none;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:36px;color:#fff}
+.xi .no{background:#e5484d}.xi .ok{background:#3a8f5c}
+.xi small{display:block;font-size:28px;color:#8fa1ba;font-weight:600}
+.conf{position:absolute;left:50%;width:600px;margin-left:-300px;top:720px;background:#f5f7fa;color:#14202e;border-radius:44px;padding:56px 40px;text-align:center;border:10px solid #23385a;opacity:0}
+.ck{width:130px;height:130px;border-radius:50%;background:#3a8f5c;color:#fff;font-size:76px;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 24px}
+.ct2{font-size:46px;font-weight:900}
+.cr{font-size:32px;font-weight:700;color:#4a5b70;margin-top:14px}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.row{display:flex;justify-content:center;gap:20px;margin-top:50px;flex-wrap:wrap}
+.disc{margin-top:50px;font-size:28px;color:#8fa1ba;font-weight:500;line-height:1.5}
+</style></head><body><div class="bg"></div>
+<div class="chip chipb" id="brand"><img class="chev" src="../chev.svg">حوّل</div>
+<!-- S1 hook 0-3.2 -->
+<div class="sc" id="s1"><div class="cap" style="top:400px">
+<div class="h" style="font-size:76px">قبل ما تسجّل على<br>أي <span class="y">رابط مساعدات</span>…</div>
+<div class="h" style="font-size:58px;margin-top:16px;color:#c7d2e2">جهّز هدول الـ4 📋</div></div>
+<div class="form" id="form"><div class="fh">📝 نموذج التسجيل</div>
+<div class="fl">الاسم الرباعي</div><div class="fi"><i id="cur"></i></div>
+<div class="fl">رقم الهوية</div><div class="fi"></div>
+<div class="fl">رقم الجوال</div><div class="fi"></div></div>
+</div>
+<!-- S2 3.2-6.0 -->
+<div class="sc" id="s2"><div class="cap" style="top:300px"><div class="stepn">1</div>
+<div class="h" style="font-size:66px">أرقام الهويات<br><span class="y">مكتوبة صح</span> جنبك</div></div>
+<div class="idc" id="idc">
+<div class="idr"><span>إلك</span><span class="dg">••••••••</span></div>
+<div class="idr"><span>للزوجة</span><span class="dg">••••••••</span></div>
+<div class="idr"><span>للولاد</span><span class="dg">••••••••</span></div></div>
+<div class="tag tag2" id="t2" style="top:1240px;font-size:38px;background:#e5484d">رقم واحد غلط = طلب ما بينقبل ⚠️</div>
+</div>
+<!-- S3 6.0-8.8 -->
+<div class="sc" id="s3"><div class="cap" style="top:300px"><div class="stepn">2</div>
+<div class="h" style="font-size:66px">رقم جوال <span class="y">شغّال</span><br>ومعك دايماً</div></div>
+<div class="big" id="ph" style="top:760px">📱</div>
+<div class="tag tag2" id="t3a" style="top:1040px;font-size:38px">الرسائل والتأكيد بيوصلوا عليه</div>
+<div class="tag tag2" id="t3b" style="top:1150px;font-size:36px;background:transparent;color:#c7d2e2">ما تكتب رقم مسكّر أو مش إلك ❌</div>
+</div>
+<!-- S4 8.8-11.8 -->
+<div class="sc" id="s4"><div class="cap" style="top:300px"><div class="stepn">3</div>
+<div class="h" style="font-size:62px">الرابط من<br><span class="y">مصدر موثوق</span> بس</div></div>
+<div class="xrow" style="top:760px">
+<div class="xi" id="x1"><b class="ok">✓</b><div>روابط المساعدات بحوّل<small>روابط مؤسسات موثّقة بمكان واحد</small></div></div>
+<div class="xi" id="x2"><b class="no">✕</b><div>رابط بيطلب نقود أو كود<small>هاد نصب، حتى لو باسم مؤسسة</small></div></div>
+</div></div>
+<!-- S5 11.8-14.4 -->
+<div class="sc" id="s5"><div class="cap" style="top:300px"><div class="stepn">4</div>
+<div class="h" style="font-size:62px">صوّر <span class="y">شاشة التأكيد</span><br>بعد ما تخلّص</div></div>
+<div class="conf" id="conf"><div class="ck">✓</div><div class="ct2">تم استلام طلبك</div><div class="cr">رقم الطلب: <span style="direction:ltr;display:inline-block">58213</span></div></div>
+<div class="tag tag2" id="t5" style="top:1260px;font-size:38px">📸 دليلك إذا بدك تراجع بعدين</div>
+<div class="flash" id="fl"></div>
+</div>
+<!-- S6 end 14.4-17 -->
+<div class="sc" id="s6"><div class="cap" style="top:460px">
+<div class="chip" style="justify-content:center;font-size:150px;gap:34px"><img class="chev" style="width:180px;height:180px" src="../chev.svg">حوّل</div>
+<div class="h" style="font-size:70px;margin-top:50px">روابط المساعدات الموثوقة<br><span class="y">بمكان واحد</span> 💛</div>
+<div class="row"><div class="tag">مجاني</div><div class="tag">بدون إعلانات</div><div class="tag">قريباً أرقام المؤسسات</div></div>
+<div style="margin-top:56px"><span class="btn" style="font-size:44px;padding:20px 48px">🔗 الرابط بالبايو</span></div>
+<div class="disc">حوّل أداة مساعدة وليست جهة مالية<br>ولا تابعة لأي مؤسسة مساعدات</div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.35), o=1-ease((t-(b-.3))/.3); const v=Math.min(i,o);
+ el.style.opacity=v; el.style.transform=`translateY(${(1-i)*60}px) scale(${.96+.04*i})`;}
+function up(id,t,a){const e=ease((t-a)/.4);$(id).style.opacity=e;$(id).style.transform=`translateY(${(1-e)*50}px)`;}
+function tagIn(id,t,a){const e=ease((t-a)/.35); $(id).style.opacity=e; $(id).style.transform=`translateX(-50%) translateY(${(1-e)*30}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.35); $(id).style.opacity=e; $(id).style.transform=`scale(${.6+.4*e})`;}
+function setT(t){
+ show($('s1'),t,0,3.2); show($('s2'),t,3.2,6.0); show($('s3'),t,6.0,8.8); show($('s4'),t,8.8,11.8); show($('s5'),t,11.8,14.4);
+ up('form',t,0.6); $('cur').style.opacity=(Math.floor(t*3)%2)?0:1;
+ up('idc',t,3.5); tagIn('t2',t,4.5);
+ pop('ph',t,6.2); tagIn('t3a',t,6.8); tagIn('t3b',t,7.5);
+ up('x1',t,9.2); up('x2',t,10.0);
+ pop('conf',t,12.0); $('fl').style.opacity=(t>12.9&&t<13.3)?(1-(t-12.9)/.4)*.85:0; tagIn('t5',t,13.2);
+ const e=ease((t-14.4)/.5); $('s6').style.opacity=e; $('s6').style.transform=`scale(${.9+.1*e})`;
+ $('brand').style.opacity=(t>0.3&&t<3.0)?.9:0;
+}
+setT(0);
+</script></body></html>
