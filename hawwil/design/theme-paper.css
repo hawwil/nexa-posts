@@ -1,0 +1,12 @@
+/* Look "ورق": off-white paper, navy ink, yellow marker highlight, bold outlined cards. Load after base.css; use chev-paper.svg */
+html,body{background:#f5f7fa;color:#14202e}
+.bg{background:radial-gradient(520px 520px at 100% 0%,rgba(255,194,14,.55),transparent 70%),radial-gradient(600px 500px at 0% 100%,rgba(60,110,190,.12),transparent 70%),#f5f7fa}
+.y{color:#14202e;background:linear-gradient(transparent 58%,#ffc20e 58%,#ffc20e 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kicker{color:#55657a}
+.card,.xi{background:#fff;color:#14202e;border:4px solid #14202e;box-shadow:10px 10px 0 #14202e}
+.cs,.xi small{color:#55657a}
+.num,.xi b,.stepn{background:#ffc20e;color:#14202e;border:4px solid #14202e}
+.tag{background:#14202e;color:#fff}
+.btn{background:#ffc20e;color:#14202e;border:4px solid #14202e;box-shadow:6px 6px 0 #14202e}
+.pill{border-color:#14202e;color:#14202e}
+.disc{color:#55657a!important}
