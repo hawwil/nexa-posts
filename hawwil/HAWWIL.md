@@ -38,6 +38,13 @@ Content pillars: (1) how-to and tips (one feature per piece), (2) real daily sit
   - Never the same look two days in a row for reels, and story/post/reel of the same day each use a different look.
   - Vary layout too, not only colors: full-screen chat/notes/SMS mockups, huge single number or word, real app screenshot as the hero, split screen ✓/✕, checklist. Don't reuse the "pill + headline + 3 numbered cards" layout more than twice a week.
   - Reels open on the hook sentence with no logo; brand only at the end.
+- REEL STYLE "أسلوب ChatGPT" (owner, Dec 8, 2026; from the fake-receipt idea he liked): a reel is not an ad for the app. It solves one real daily problem in Gaza so people who don't know the page watch, save and share it, and feel "this page told me something I needed".
+  - Structure: 0-3 s warning/hook sentence on screen at once (e.g. «صورة التحويل… مش نقود!»), 3-9 s the problem as a real situation, 9-15 s the solution (simple checks people can do), last 2-3 s brand line + "احفظه وابعته لـ…".
+  - Big clear text (many watch muted), short lines, no long intro or outro.
+  - Calm, steady music under it, not hype.
+  - Last frame should visually echo the first so it loops and gets rewatched.
+  - Hawwil appears at the end as the helpful brand, never with a claim it can't back (it only builds USSD codes; it does not verify received transfers).
+  - Caption: open with the warning, 2-3 short lines of the fix, CTA "احفظ الفيديو وابعته لـ…" and one question.
 
 ## Publishing pipeline
 1. Put sources in `hawwil/design/`, outputs in `hawwil/posts/` with dated, never-reused filenames (`2026-11-30-taxi-reel.mp4`).
