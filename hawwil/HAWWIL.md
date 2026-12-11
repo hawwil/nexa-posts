@@ -46,6 +46,8 @@ Content pillars: (1) how-to and tips (one feature per piece), (2) real daily sit
   - Hawwil appears at the end as the helpful brand, never with a claim it can't back (it only builds USSD codes; it does not verify received transfers).
   - Caption: open with the warning, 2-3 short lines of the fix, CTA "احفظ الفيديو وابعته لـ…" and one question.
 
+- KINETIC STYLE (owner, Dec 11, 2026): about once a week, make a reel in the kinetic-typography style (one big word or short question per beat, word pops synced to hits in the music, scrolling keyword ticker bands, small counter like 01 / 03, a quick app shot, brand end). Reference build: `design/reel-kinetic/` (first one scheduled Dec 12). Keep it if it gets good reach; drop or space it out if it flops. Always new words and topics, still following the look rotation.
+
 ## Publishing pipeline
 1. Put sources in `hawwil/design/`, outputs in `hawwil/posts/` with dated, never-reused filenames (`2026-11-30-taxi-reel.mp4`).
 2. Commit and push to `main`. Media URL: `https://raw.githubusercontent.com/hawwil/nexa-posts/main/hawwil/posts/<file>`
