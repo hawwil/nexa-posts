@@ -1,0 +1,95 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:84px;right:84px;top:300px;text-align:center}
+.stepn{display:inline-flex;height:76px;padding:0 34px;border-radius:40px;font-weight:900;font-size:40px;align-items:center;justify-content:center;margin-bottom:18px}
+.tag2{position:absolute;left:50%;transform:translateX(-50%);opacity:0;white-space:nowrap}
+.flow{position:absolute;left:110px;right:110px;display:flex;align-items:center;justify-content:space-between}
+.box{width:370px;background:#fff;border:4px solid #14202e;box-shadow:10px 10px 0 #14202e;border-radius:36px;padding:30px 20px;text-align:center}
+.box .l{font-size:34px;font-weight:700;color:#55657a}
+.box .v{font-size:84px;font-weight:900;line-height:1.3}
+.box .v.red{color:#e5484d}
+.arr{font-size:120px;font-weight:900;color:#e5484d;line-height:1}
+.cut{position:absolute;left:50%;transform:translateX(-50%) rotate(-4deg);background:#e5484d;color:#fff;border:4px solid #14202e;border-radius:20px;padding:10px 34px;font-size:44px;font-weight:900;white-space:nowrap;opacity:0}
+.sheet{position:absolute;left:150px;right:150px;background:#fff;border:4px solid #14202e;box-shadow:10px 10px 0 #14202e;border-radius:16px;padding:30px 44px;background-image:repeating-linear-gradient(transparent 0 86px,#cfd8e3 86px 89px);background-position:0 26px}
+.sheet .hd{font-size:36px;font-weight:900;color:#55657a;height:86px;line-height:86px}
+.ln{display:flex;justify-content:space-between;align-items:center;height:89px;font-size:44px;font-weight:800;opacity:0}
+.ln b{color:#e5484d;font-weight:900}
+.tot{font-size:48px;font-weight:900;color:#e5484d;text-align:center;height:89px;line-height:89px;opacity:0}
+.xrow{position:absolute;left:110px;right:110px;display:flex;flex-direction:column;gap:30px}
+.xi{border-radius:30px;padding:26px 32px;display:flex;align-items:center;gap:24px;font-size:44px;font-weight:800;opacity:0}
+.xi b{flex:none;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px}
+.xi small{display:block;font-size:30px;font-weight:600}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:8px solid #14202e;box-shadow:12px 12px 0 #14202e;background:#f3f5f8}
+.phone img{display:block;width:100%;position:relative}
+.ring{position:absolute;border:7px solid #e5484d;border-radius:40px;opacity:0}
+.row{display:flex;justify-content:center;gap:20px;margin-top:46px;flex-wrap:wrap}
+.disc{margin-top:40px;font-size:28px;font-weight:500;line-height:1.5}
+</style><link rel="stylesheet" href="../theme-paper.css"></head><body><div class="bg"></div>
+<!-- S1 hook 0-3.2 -->
+<div class="sc" id="s1"><div class="cap" style="top:330px">
+<div class="h" style="font-size:100px">قبل ما تكيّش…<br><span class="y">استنى!</span> ✋</div></div>
+<div class="flow" id="fl" style="top:860px">
+<div class="box"><div class="l">بالمحفظة</div><div class="v">100 ₪</div></div>
+<div class="arr">←</div>
+<div class="box"><div class="l">بإيدك كاش</div><div class="v red">أقل!</div></div>
+</div>
+<div class="cut" id="ct" style="top:1170px">✂️ العمولة</div>
+</div>
+<!-- S2 3.2-6.4 -->
+<div class="sc" id="s2"><div class="cap" style="top:300px">
+<div class="h" style="font-size:70px">كل مرة بتكيّش…<br>بتدفع <span class="y">من نقودك</span></div></div>
+<div class="sheet" id="sh" style="top:720px"><div class="hd">✍️ هالأسبوع:</div>
+<div class="ln" id="l1">الأحد: كيّشت <b>– عمولة</b></div>
+<div class="ln" id="l2">التلاتا: كيّشت <b>– عمولة</b></div>
+<div class="ln" id="l3">الخميس: كيّشت <b>– عمولة</b></div>
+<div class="tot" id="tt">قديش راحوا عليك؟ 🤔</div>
+</div>
+<div class="tag tag2" id="t2" style="top:1330px;font-size:38px;background:#e5484d">والنقود بتخلص أسرع</div>
+</div>
+<!-- S3 6.4-10.6 -->
+<div class="sc" id="s3"><div class="cap" style="top:290px"><div class="stepn num" style="width:auto;height:76px;border-radius:40px;font-size:40px">الحل ✅</div>
+<div class="h" style="font-size:72px">قبل ما تكيّش<br><span class="y">اسأل أول</span></div></div>
+<div class="xrow" style="top:800px">
+<div class="xi card" id="x1"><b class="num">1</b><div>المحل بيقبل تحويل؟<small>سوبرماركت، صيدلية، خضرجي</small></div></div>
+<div class="xi card" id="x2"><b class="num">2</b><div>السوّاق بيقبل تحويل؟<small>اسأله قبل ما تركب</small></div></div>
+<div class="xi card" id="x3"><b class="num">3</b><div>خلّي الكاش للي ما إله بديل<small>واللي بيقبل تحويل… حوّله</small></div></div>
+</div></div>
+<!-- S4 10.6-13.6 -->
+<div class="sc" id="s4"><div class="cap" style="top:290px">
+<div class="h" style="font-size:66px">ادفع من محفظتك مباشرة<br><span class="y">بدون عمولة تكييش</span></div></div>
+<div class="phone" id="ph" style="top:640px;height:530px"><img src="../../assets/shot2_form.png" style="top:-378px">
+<div class="ring" id="rg" style="left:18px;top:418px;width:590px;height:100px"></div></div>
+<div class="tag tag2" id="t4" style="top:1225px;font-size:38px">جوال باي أو بال باي… وبدون إنترنت</div>
+</div>
+<!-- S5 end 13.6-17 -->
+<div class="sc" id="s5"><div class="cap" style="top:330px">
+<div class="h" style="font-size:88px">قبل ما تكيّش…<br><span class="y">جرّب تحوّل</span></div>
+<div class="row"><div class="tag">📌 احفظه</div><div class="tag">📤 ابعته لحدا بيكيّش كل يوم</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:80px"><img class="chev" style="width:130px;height:130px" src="../chev-paper.svg">حوّل</div>
+<div class="h" style="font-size:44px;margin-top:20px">تحويل أسهل وأوضح، بدون إنترنت</div>
+<div style="margin-top:44px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc">حوّل أداة مساعدة وليست جهة مالية<br>ولا تابعة لجوال باي أو بال باي</div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); const v=Math.min(i,o);
+ el.style.opacity=v; el.style.transform=`translateY(${(1-i)*60}px) scale(${.96+.04*i})`;}
+function up(id,t,a){const e=ease((t-a)/.4);$(id).style.opacity=e;$(id).style.transform=`translateY(${(1-e)*50}px)`;}
+function tagIn(id,t,a){const e=ease((t-a)/.35); $(id).style.opacity=e; $(id).style.transform=`translateX(-50%) translateY(${(1-e)*30}px)`;}
+function setT(t){
+ const s1=$('s1'); s1.style.opacity=t<0.05?1:1-ease((t-2.9)/.3); s1.style.transform='none';
+ show($('s2'),t,3.2,6.4); show($('s3'),t,6.4,10.6); show($('s4'),t,10.6,13.6);
+ const f=ease(t/.4); $('fl').style.transform=`scale(${.94+.06*f})`;
+ const c=ease((t-1.0)/.3); $('ct').style.opacity=c; $('ct').style.transform=`translateX(-50%) rotate(-4deg) scale(${1.4-.4*c})`;
+ const n=ease((t-3.4)/.4); $('sh').style.transform=`rotate(${1.5*(1-n)}deg) scale(${.92+.08*n})`;
+ up('l1',t,3.6); up('l2',t,4.0); up('l3',t,4.4); up('tt',t,4.9);
+ tagIn('t2',t,5.3);
+ up('x1',t,7.0); up('x2',t,7.8); up('x3',t,8.6);
+ const p=ease((t-10.8)/.4); $('ph').style.transform=`scale(${.9+.1*p})`;
+ const r=ease((t-11.4)/.3); $('rg').style.opacity=r*(0.75+0.25*Math.sin(t*8)); $('rg').style.transform=`scale(${1.08-.08*r})`;
+ tagIn('t4',t,11.9);
+ const e=ease((t-13.6)/.45); $('s5').style.opacity=e; $('s5').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
