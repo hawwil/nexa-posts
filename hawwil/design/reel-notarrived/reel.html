@@ -1,0 +1,90 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:84px;right:84px;top:300px;text-align:center}
+.tag2{position:absolute;left:50%;transform:translateX(-50%);opacity:0;white-space:nowrap}
+.chat{position:absolute;left:110px;right:110px;display:flex;flex-direction:column;gap:30px}
+.b{border-radius:44px;padding:28px 40px;font-size:54px;font-weight:900;line-height:1.35;box-shadow:0 14px 0 rgba(15,28,46,.14)}
+.b small{display:block;font-size:28px;font-weight:700;opacity:.7;margin-bottom:4px}
+.b.me{background:#0f1c2e;color:#fff;border-radius:44px 44px 44px 10px;align-self:flex-start}
+.b.me span{color:#ffc20e}
+.b.him{background:#fff;color:#0f1c2e;border-radius:44px 44px 10px 44px;align-self:flex-end;opacity:0}
+.rc{position:absolute;left:120px;right:120px;display:flex;align-items:center;justify-content:center;gap:30px}
+.rcpt{background:#fff;border-radius:34px;padding:30px 34px;text-align:center;box-shadow:0 14px 0 rgba(15,28,46,.14);opacity:0;width:330px}
+.rcpt .a{font-size:78px;font-weight:900;direction:ltr}
+.rcpt .s{font-size:30px;font-weight:700;color:#55657a}
+.plus{font-size:90px;font-weight:900;opacity:0}
+.tot{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;background:#e5484d;color:#fff;border-radius:30px;padding:20px 46px;font-size:56px;font-weight:900;opacity:0}
+.xrow{position:absolute;left:90px;right:90px;display:flex;flex-direction:column;gap:24px}
+.xi{border-radius:30px;padding:22px 30px;display:flex;align-items:center;gap:24px;font-size:44px;font-weight:900;opacity:0}
+.xi b{flex:none;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px}
+.xi small{display:block;font-size:30px;font-weight:600;line-height:1.4}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:8px solid #0f1c2e;background:#f3f5f8;box-shadow:0 18px 0 rgba(15,28,46,.18)}
+.phone img{display:block;width:100%;position:relative}
+.ring{position:absolute;border:7px solid #e5484d;border-radius:30px;opacity:0}
+.row{display:flex;justify-content:center;gap:20px;margin-top:46px;flex-wrap:wrap}
+.disc{margin-top:40px;font-size:28px;font-weight:500;line-height:1.5}
+</style><link rel="stylesheet" href="../theme-sun.css"></head><body><div class="bg"></div>
+<!-- S1 hook 0-3.2 -->
+<div class="sc" id="s1"><div class="cap" style="top:290px">
+<div class="h" style="font-size:104px">✋ لا تحوّل<br><span class="y">مرة تانية!</span></div></div>
+<div class="chat" style="top:880px">
+<div class="b me" id="m1"><small>إنت</small>حوّلتلك <span>50 ₪</span> ✅</div>
+<div class="b him" id="m2"><small>أبو سامي</small>ما وصلني إشي 🤷‍♂️</div>
+</div></div>
+<!-- S2 3.2-6.6 -->
+<div class="sc" id="s2"><div class="cap" style="top:300px">
+<div class="h" style="font-size:74px">حوّلت كمان مرة…<br>وطلع <span class="y">الأول وصل</span> 😕</div></div>
+<div class="rc" style="top:820px">
+<div class="rcpt" id="r1"><div class="a">50 ₪</div><div class="s">التحويل الأول</div></div>
+<div class="plus" id="pl">+</div>
+<div class="rcpt" id="r2"><div class="a">50 ₪</div><div class="s">التحويل التاني</div></div>
+</div>
+<div class="tot" id="tt" style="top:1140px">✕ دفعت مرتين</div>
+</div>
+<!-- S3 6.6-11.6 -->
+<div class="sc" id="s3"><div class="cap" style="top:290px">
+<div class="h" style="font-size:72px">قبل ما تعيد…<br><span class="y">تأكّد من 4</span></div></div>
+<div class="xrow" style="top:640px">
+<div class="xi card" id="x1"><b class="num">1</b><div>رسالة الخصم وصلتك؟ 📩<small>من جوال باي أو بال باي نفسها</small></div></div>
+<div class="xi card" id="x2"><b class="num">2</b><div>الرقم والمبلغ صح؟<small>ارجع شوف لمين حوّلت وقدّيش</small></div></div>
+<div class="xi card" id="x3"><b class="num">3</b><div>خلّيه يفتح محفظته 👛<small>يشوف الرصيد… الرسالة أحياناً بتتأخر</small></div></div>
+<div class="xi card" id="x4"><b class="num">4</b><div>انخصم وما وصل؟ ☎️<small>كلّم خدمة الزبائن ومعك رسالة الخصم</small></div></div>
+</div></div>
+<!-- S4 11.6-14.2 -->
+<div class="sc" id="s4"><div class="cap" style="top:290px">
+<div class="h" style="font-size:68px">لمين حوّلت وقدّيش؟<br>افتح <span class="y">«تحويلاتي»</span></div></div>
+<div class="phone" id="ph" style="top:690px;height:430px"><img src="../../assets/shot1_home.png">
+<div class="ring" id="rg" style="left:216px;top:124px;width:206px;height:96px"></div></div>
+<div class="tag tag2" id="t4" style="top:1180px;font-size:38px">كل تحويل من حوّل بينحفظ عندك ✅</div>
+</div>
+<!-- S5 end 14.2-17 -->
+<div class="sc" id="s5"><div class="cap" style="top:290px">
+<div class="h" style="font-size:88px">استنى وتأكّد…<br>✋ <span class="y">لا تدفع مرتين</span></div>
+<div class="row"><div class="tag">📌 احفظه</div><div class="tag">📤 ابعته لأهلك</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:70px"><img class="chev" style="width:130px;height:130px" src="../chev-dark.svg">حوّل</div>
+<div class="h" style="font-size:44px;margin-top:20px">تحويل أسهل وأوضح، بدون إنترنت</div>
+<div style="margin-top:40px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc">حوّل أداة مساعدة وليست جهة مالية<br>ولا تابعة لجوال باي أو بال باي</div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); const v=Math.min(i,o);
+ el.style.opacity=v; el.style.transform=`translateY(${(1-i)*60}px) scale(${.96+.04*i})`;}
+function up(id,t,a){const e=ease((t-a)/.4);$(id).style.opacity=e;$(id).style.transform=`translateY(${(1-e)*50}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e;$(id).style.transform=`scale(${.6+.4*e+.08*Math.sin(cl((t-a)/.5)*Math.PI)})`;}
+function tagIn(id,t,a){const e=ease((t-a)/.35); $(id).style.opacity=e; $(id).style.transform=`translateX(-50%) translateY(${(1-e)*30}px)`;}
+function setT(t){
+ const s1=$('s1'); s1.style.opacity=t<0.05?1:1-ease((t-2.9)/.3); s1.style.transform='none';
+ $('m1').style.opacity=1; pop('m2',t,0.7);
+ show($('s2'),t,3.2,6.6); show($('s3'),t,6.6,11.6); show($('s4'),t,11.6,14.2);
+ pop('r1',t,3.5); pop('pl',t,4.1); pop('r2',t,4.4);
+ const e2=ease((t-5.1)/.3); $('tt').style.opacity=e2; $('tt').style.transform=`translateX(-50%) scale(${1.3-.3*e2}) rotate(${-4*e2}deg)`;
+ up('x1',t,7.0); up('x2',t,7.9); up('x3',t,8.8); up('x4',t,9.7);
+ const p=ease((t-11.8)/.4); $('ph').style.transform=`scale(${.9+.1*p})`;
+ const r=ease((t-12.3)/.3); $('rg').style.opacity=r*(0.75+0.25*Math.sin(t*8));
+ tagIn('t4',t,12.7);
+ const e=ease((t-14.2)/.45); $('s5').style.opacity=e; $('s5').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
