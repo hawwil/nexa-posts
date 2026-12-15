@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:70px;right:70px;top:280px;text-align:center}
+/* pharmacy scene */
+.shopf{position:absolute;left:120px;right:120px;top:740px;background:#fff;border-radius:44px;box-shadow:0 16px 0 rgba(15,28,46,.16);overflow:hidden}
+.awn{height:70px;background:repeating-linear-gradient(90deg,#1f9d55 0 70px,#fff 70px 140px);border-bottom:6px solid #0f1c2e}
+.sign{display:flex;align-items:center;justify-content:center;gap:22px;padding:20px 0 6px;font-size:62px;font-weight:900;color:#0f1c2e}
+.cross{width:70px;height:70px;position:relative}.cross:before,.cross:after{content:"";position:absolute;background:#1f9d55;border-radius:6px}
+.cross:before{left:24px;top:0;width:22px;height:70px}.cross:after{left:0;top:24px;width:70px;height:22px}
+.counter{display:flex;justify-content:center;align-items:flex-end;gap:30px;padding:46px 0 30px}
+.box{background:#e9f6ee;border:4px solid #0f1c2e;border-radius:18px;padding:16px 26px;font-size:40px;font-weight:900;position:relative}
+.price{position:absolute;top:-58px;left:-40px;background:#0f1c2e;color:#ffc20e;border-radius:16px;padding:2px 18px;font-size:42px;font-weight:900;transform:rotate(-8deg)}
+.chat{position:absolute;left:110px;right:110px;top:1160px;display:flex;flex-direction:column;gap:22px}
+.b{border-radius:40px;padding:18px 34px;font-size:46px;font-weight:900;line-height:1.3;opacity:0;box-shadow:0 10px 0 rgba(15,28,46,.15)}
+.b small{display:block;font-size:27px;font-weight:700;opacity:.65}
+.b.him{background:#fff;color:#0f1c2e;border-radius:40px 40px 10px 40px;align-self:flex-end}
+.b.me{background:#0f1c2e;color:#fff;border-radius:40px 40px 40px 10px;align-self:flex-start}
+.stamp{position:absolute;left:50%;top:1470px;white-space:nowrap;background:#e5484d;color:#fff;border-radius:28px;padding:14px 40px;font-size:48px;font-weight:900;opacity:0}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:8px solid #0f1c2e;background:#f3f5f8;box-shadow:0 18px 0 rgba(15,28,46,.18)}
+.phone img{display:block;width:100%;position:relative}
+.ring{position:absolute;border:8px solid #e5484d;border-radius:34px;opacity:0}
+.row{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.st{border-radius:26px;padding:14px 30px;font-size:44px;font-weight:900;opacity:0;border:4px solid #0f1c2e}
+.st.no{background:#fff;color:#e5484d}.st.ok{background:#0f1c2e;color:#fff}
+</style><link rel="stylesheet" href="../theme-sun.css"></head><body><div class="bg"></div>
+<!-- S1 hook 0-3 -->
+<div class="sc" id="s1"><div class="cap">
+<div class="h" id="hk" style="font-size:90px">الدوا 20 ₪ 💊<br><span class="y">والنت مقطوع!</span></div></div>
+<div class="stamp" id="sp">📵 لا يوجد اتصال بالإنترنت</div>
+<div class="shopf" id="sf"><div class="awn"></div>
+<div class="sign"><div class="cross"></div>صيدلية</div>
+<div class="counter"><div class="box"><span class="price">20 ₪</span>💊 دوا الولد</div></div></div>
+<div class="chat">
+<div class="b him" id="m1"><small>الصيدلي</small>كاش ولا تحويل؟</div>
+<div class="b me" id="m2"><small>إنت</small>ما معي كاش… والنت مقطوع 😩</div>
+</div>
+</div>
+<!-- S2 3-6.6 -->
+<div class="sc" id="s2"><div class="cap">
+<div class="h" style="font-size:80px">التحويل بالكود<br><span class="y">ما بدو إنترنت</span> ✋</div></div>
+<div class="phone" id="ph" style="top:690px;height:860px"><img src="../../assets/shot2_form.png" style="top:-23px">
+<div class="ring" id="rg" style="left:4px;top:396px;width:616px;height:232px"></div>
+<div class="ring" id="rg2" style="left:4px;top:742px;width:616px;height:106px"></div></div>
+</div>
+<!-- S3 6.6-9 -->
+<div class="sc" id="s3"><div class="cap">
+<div class="h" style="font-size:76px">حوّل بيجهّز الكود…<br><span class="y">وشبكة الجوال بتكفي</span> 📶</div></div>
+<div class="phone" id="ph3" style="top:700px;height:560px"><img src="../../assets/shot3_code.png" style="top:-10px"></div>
+<div class="row" style="position:absolute;left:0;right:0;top:1350px"><div class="st no" id="c1">🌐 إنترنت ✕</div><div class="st ok" id="c2">📶 شبكة جوال ✓</div></div>
+</div>
+<!-- S4 end 9-11 -->
+<div class="sc" id="s4"><div class="cap" style="top:300px">
+<div class="h" style="font-size:90px">النت مقطوع؟ 📵<br><span class="y">الدفع مش مقطوع</span></div>
+<div class="row" style="margin-top:34px"><div class="tag" style="font-size:38px">📤 ابعته لأهلك… كتير ما بيعرفوها</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:90px"><img class="chev" style="width:130px;height:130px" src="../chev-dark.svg">حوّل</div>
+<div style="margin-top:44px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc" style="font-size:28px;font-weight:600;margin-top:60px">حوّل أداة مساعدة وليست جهة مالية ولا تابعة لجوال باي أو بال باي</div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); el.style.opacity=Math.min(i,o); el.style.transform=`translateY(${(1-i)*60}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.25);$(id).style.opacity=e;$(id).style.transform=`scale(${.6+.4*e+.07*Math.sin(cl((t-a)/.45)*Math.PI)})`;}
+function ring(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e*(.75+.25*Math.sin((t-a)*8));}
+function setT(t){
+ $('s1').style.opacity=1-ease((t-2.75)/.25);
+ $('hk').style.transform=`scale(${1+.06*Math.sin(cl(t/.5)*Math.PI)})`;
+ const f=ease(t/.3); $('sf').style.transform=`translateY(${(1-f)*80}px)`; 
+ pop('m1',t,0.35); pop('m2',t,0.85);
+ const e2=ease((t-1.5)/.3); $('sp').style.opacity=e2; $('sp').style.transform=`translateX(-50%) scale(${1.3-.3*e2}) rotate(${-3*e2}deg)`;
+ show($('s2'),t,3.0,6.6); show($('s3'),t,6.6,9.0);
+ const p=ease((t-3.1)/.4); $('ph').style.transform=`scale(${.9+.1*p})`;
+ ring('rg',t,3.9); ring('rg2',t,4.9);
+ const p3=ease((t-6.7)/.4); $('ph3').style.transform=`scale(${.9+.1*p3})`;
+ pop('c1',t,7.4); pop('c2',t,7.9);
+ const e=ease((t-9.0)/.4); $('s4').style.opacity=e; $('s4').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
