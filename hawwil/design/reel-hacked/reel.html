@@ -1,0 +1,80 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:70px;right:70px;top:270px;text-align:center}
+/* whatsapp-like chat */
+.wa{position:absolute;left:110px;right:110px;top:720px;background:#efe7dc;border:5px solid #14202e;border-radius:44px;overflow:hidden;box-shadow:12px 12px 0 #14202e}
+.wah{display:flex;align-items:center;gap:22px;background:#14202e;color:#fff;padding:22px 34px}
+.av{width:84px;height:84px;border-radius:50%;background:#ffc20e;color:#14202e;display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:900}
+.wn{font-size:44px;font-weight:900;line-height:1.1}.wn small{display:block;font-size:26px;font-weight:600;opacity:.7}
+.wab{padding:34px 30px 40px;display:flex;flex-direction:column;gap:22px;min-height:560px}
+.b{background:#fff;color:#14202e;border-radius:34px 34px 34px 8px;align-self:flex-start;padding:16px 30px;font-size:46px;font-weight:800;line-height:1.35;opacity:0;box-shadow:0 6px 0 rgba(20,32,46,.12)}
+.b .t{font-size:24px;font-weight:600;color:#7a8696;margin-inline-start:14px}
+.stamp{position:absolute;left:50%;top:1420px;white-space:nowrap;background:#e5484d;color:#fff;border:5px solid #14202e;border-radius:28px;padding:14px 40px;font-size:50px;font-weight:900;opacity:0}
+.cards{position:absolute;left:90px;right:90px;top:700px;display:flex;flex-direction:column;gap:42px}
+.card{opacity:0}
+.ic{flex:none;width:110px;height:110px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-size:62px;background:#ffc20e;border:4px solid #14202e}
+.ct{font-size:50px}.cs{font-size:33px}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:8px solid #14202e;background:#f3f5f8;box-shadow:12px 12px 0 #14202e}
+.phone img{display:block;width:100%;position:relative}
+.ring{position:absolute;border:8px solid #e5484d;border-radius:30px;opacity:0}
+.row{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.st{border-radius:26px;padding:14px 30px;font-size:42px;font-weight:900;opacity:0;border:4px solid #14202e}
+.st.no{background:#fff;color:#e5484d}.st.ok{background:#14202e;color:#fff}
+</style><link rel="stylesheet" href="../theme-paper.css"></head><body><div class="bg"></div>
+<!-- S1 hook 0-3 -->
+<div class="sc" id="s1"><div class="cap">
+<div class="h" id="hk" style="font-size:92px">«حوّللي ضروري» 🚨<br><span class="y">ممكن مش هو!</span></div></div>
+<div class="wa" id="wa"><div class="wah"><div class="av">م</div><div class="wn">أخوي محمد ❤️<small>متصل الآن</small></div></div>
+<div class="wab">
+<div class="b" id="m1">ضروري حوّللي 200 ₪ هلأ 🙏<span class="t">9:41</span></div>
+<div class="b" id="m2">مش على رقمي… على هاد:<br><bdi dir="ltr">056 400 7788</bdi><span class="t">9:41</span></div>
+<div class="b" id="m3">ما بقدر أحكي هلأ، بس حوّل<span class="t">9:42</span></div>
+</div></div>
+<div class="stamp" id="sp">🚩 حسابه ممكن يكون مسروق</div>
+</div>
+<!-- S2 3-6.6 -->
+<div class="sc" id="s2"><div class="cap">
+<div class="h" style="font-size:84px">قبل ما تحوّل…<br><span class="y">اتصل فيه</span> 📞</div></div>
+<div class="cards">
+<div class="card" id="k1"><div class="ic">📞</div><div><div class="ct">اتصل على رقمه اللي بتعرفه</div><div class="cs">صوته… مش رسالة</div></div></div>
+<div class="card" id="k2"><div class="ic">❓</div><div><div class="ct">اسأله سؤال ما بيعرفه غيره</div><div class="cs">إشي بينك وبينه بس</div></div></div>
+<div class="card" id="k3"><div class="ic">🚩</div><div><div class="ct">رقم جديد + استعجال</div><div class="cs">= لا تحوّل ولا شيكل</div></div></div>
+</div></div>
+<!-- S3 6.6-9 -->
+<div class="sc" id="s3"><div class="cap">
+<div class="h" style="font-size:74px">حوّل لأهلك على<br><span class="y">الرقم المحفوظ</span> ⭐</div></div>
+<div class="phone" id="ph" style="top:700px;height:420px"><img src="../../assets/shot2_form.png" style="top:-10px">
+<div style="position:absolute;left:335px;top:152px;width:250px;height:50px;background:#fff;display:flex;align-items:center;justify-content:flex-start;padding-right:14px;font-size:27px;font-weight:800;color:#14202e;direction:rtl">أخوي محمد</div>
+<div class="ring" id="rg" style="left:18px;top:148px;width:92px;height:100px"></div></div>
+<div class="row" style="position:absolute;left:0;right:0;top:1220px"><div class="st ok" id="c1">⭐ رقم من المفضلة ✓</div><div class="st no" id="c2">✉️ رقم من رسالة ✕</div></div>
+</div>
+<!-- S4 end 9-11 -->
+<div class="sc" id="s4"><div class="cap" style="top:300px">
+<div class="h" style="font-size:90px">«حوّللي ضروري»؟ 🚨<br><span class="y">اتصل أول</span></div>
+<div class="row" style="margin-top:34px"><div class="tag" style="font-size:38px">📤 ابعته لأهلك وكبار السن</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:90px"><img class="chev" style="width:130px;height:130px" src="../chev-paper.svg">حوّل</div>
+<div style="margin-top:44px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc" style="font-size:28px;font-weight:600;margin-top:60px">حوّل أداة مساعدة وليست جهة مالية ولا تابعة لجوال باي أو بال باي</div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); el.style.opacity=Math.min(i,o); el.style.transform=`translateY(${(1-i)*60}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.25);$(id).style.opacity=e;$(id).style.transform=`scale(${.6+.4*e+.07*Math.sin(cl((t-a)/.45)*Math.PI)})`;}
+function slide(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e;$(id).style.transform=`translateX(${(1-e)*-120}px)`;}
+function ring(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e*(.75+.25*Math.sin((t-a)*8));}
+function setT(t){
+ $('s1').style.opacity=1-ease((t-2.75)/.25);
+ $('hk').style.transform=`scale(${1+.06*Math.sin(cl(t/.5)*Math.PI)})`;
+ const f=ease(t/.3); $('wa').style.transform=`translateY(${(1-f)*80}px)`;
+ $('m1').style.opacity=1; pop('m2',t,0.6); pop('m3',t,1.15);
+ const e2=ease((t-1.7)/.3); $('sp').style.opacity=e2; $('sp').style.transform=`translateX(-50%) scale(${1.3-.3*e2}) rotate(${-3*e2}deg)`;
+ show($('s2'),t,3.0,6.6); show($('s3'),t,6.6,9.0);
+ slide('k1',t,3.35); slide('k2',t,4.2); slide('k3',t,5.05);
+ const p=ease((t-6.7)/.4); $('ph').style.transform=`scale(${.9+.1*p})`;
+ ring('rg',t,7.2); pop('c1',t,7.7); pop('c2',t,8.1);
+ const e=ease((t-9.0)/.4); $('s4').style.opacity=e; $('s4').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
