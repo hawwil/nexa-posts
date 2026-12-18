@@ -1,0 +1,99 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px;overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:70px;right:70px;top:250px;text-align:center}
+/* rain */
+.rain{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.drop{position:absolute;width:5px;height:70px;border-radius:4px;background:linear-gradient(#3c6ebe00,#3c6ebe99);transform:rotate(14deg)}
+/* taxi */
+.scene{position:absolute;left:120px;right:120px;top:700px;height:400px}
+.taxi{position:absolute;left:50%;top:40px;width:720px;margin-left:-360px;height:330px}
+.sign{position:absolute;left:50%;top:0;width:210px;margin-left:-105px;height:62px;background:#14202e;color:#ffc20e;border-radius:16px 16px 6px 6px;font-size:36px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.cab{position:absolute;left:120px;right:120px;top:58px;height:120px;background:#ffc20e;border:6px solid #14202e;border-bottom:none;border-radius:70px 70px 0 0;display:flex;gap:22px;padding:22px 40px 0}
+.win{flex:1;background:#cfe0f5;border:5px solid #14202e;border-radius:34px 34px 8px 8px}
+.body{position:absolute;left:0;right:0;top:172px;height:110px;background:#ffc20e;border:6px solid #14202e;border-radius:36px;}
+.body:before{content:"";position:absolute;left:20px;right:20px;top:42px;height:16px;background:repeating-linear-gradient(90deg,#14202e 0 22px,#fff 22px 44px)}
+.wh{position:absolute;top:240px;width:120px;height:120px;border-radius:50%;background:#14202e;border:14px solid #55657a}
+.fare{position:absolute;right:-10px;top:-6px;background:#fff;border:5px solid #14202e;border-radius:24px;padding:8px 26px;font-size:44px;font-weight:900;box-shadow:8px 8px 0 #14202e;transform:rotate(4deg)}
+.bubs{position:absolute;left:110px;right:110px;top:1110px;display:flex;flex-direction:column;gap:24px}
+.b{border-radius:34px;padding:16px 32px;font-size:48px;font-weight:800;line-height:1.35;opacity:0;border:4px solid #14202e;max-width:760px}
+.b.l{align-self:flex-start;background:#fff;border-radius:34px 34px 34px 8px}
+.b.r{align-self:flex-end;background:#14202e;color:#fff;border-radius:34px 34px 8px 34px}
+.b small{display:block;font-size:28px;font-weight:700;opacity:.65}
+.stamp{position:absolute;left:50%;top:1450px;white-space:nowrap;background:#e5484d;color:#fff;border:5px solid #14202e;border-radius:28px;padding:14px 40px;font-size:50px;font-weight:900;opacity:0}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:8px solid #14202e;background:#f3f5f8;box-shadow:12px 12px 0 #14202e}
+.phone img{display:block;width:100%;position:relative}
+.ring{position:absolute;border:8px solid #e5484d;border-radius:30px;opacity:0}
+.row{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.st{border-radius:26px;padding:14px 30px;font-size:42px;font-weight:900;opacity:0;border:4px solid #14202e}
+.st.no{background:#fff;color:#e5484d}.st.ok{background:#14202e;color:#fff}
+.wal{position:absolute;left:150px;right:150px;top:1180px;background:#fff;border:5px solid #14202e;border-radius:40px;box-shadow:10px 10px 0 #14202e;padding:30px 40px;opacity:0;text-align:center}
+.wal .k{font-size:34px;font-weight:700;color:#55657a}.wal .v{font-size:86px;font-weight:900;direction:ltr}.wal .v b{color:#1f9d55}
+</style><link rel="stylesheet" href="../theme-paper.css"></head><body><div class="bg"></div>
+<div class="rain" id="rain"></div>
+<!-- S1 hook 0-3 -->
+<div class="sc" id="s1"><div class="cap">
+<div class="h" id="hk" style="font-size:96px">السوّاق<br><span class="y">ما معه فكة!</span></div>
+<div class="h" style="font-size:54px;margin-top:6px;color:#55657a">🚕 والدنيا بتشتي 🌧️</div></div>
+<div class="scene" id="sc1"><div class="taxi" id="tx">
+<div class="sign">تاكسي</div><div class="cab"><div class="win"></div><div class="win"></div></div>
+<div class="body"></div><div class="wh" style="left:90px"></div><div class="wh" style="right:90px"></div>
+<div class="fare" id="fr">الأجرة 20 ₪</div></div></div>
+<div class="bubs">
+<div class="b r" id="m1"><small>إنت</small>معي ورقة 100 بس 💵</div>
+<div class="b l" id="m2"><small>السوّاق</small>والله ما معي فكة يا عمي 🤷‍♂️</div>
+</div>
+<div class="stamp" id="sp">⏳ وإنتو الاتنين واقفين تحت المطر</div>
+</div>
+<!-- S2 3-7 -->
+<div class="sc" id="s2"><div class="cap">
+<div class="h" style="font-size:80px">حوّله الأجرة…<br><span class="y">بدون فكة</span> 📲</div></div>
+<div class="phone" id="ph" style="top:600px;height:880px"><img src="../../assets/shot2_form.png" style="top:-23px">
+<div class="ring" id="r1" style="left:4px;top:0px;width:616px;height:128px"></div>
+<div class="ring" id="r2" style="left:4px;top:396px;width:616px;height:232px"></div>
+<div class="ring" id="r3" style="left:4px;top:766px;width:616px;height:112px"></div></div>
+</div>
+<!-- S3 7-9 -->
+<div class="sc" id="s3"><div class="cap">
+<div class="h" style="font-size:80px">الكود بيشتغل<br><span class="y">بدون إنترنت</span> 📵</div></div>
+<div class="bubs" style="top:720px">
+<div class="b r" id="n1"><small>إنت</small>حوّلتلك الأجرة 📲</div>
+</div>
+<div class="wal" id="wl" style="top:960px"><div class="k">محفظة السوّاق</div><div class="v"><b>+20 ₪</b></div></div>
+<div class="bubs" style="top:1270px">
+<div class="b l" id="n2"><small>السوّاق</small>وصلت ✅ يعطيك العافية</div>
+</div>
+</div>
+<!-- S4 end 9-11 -->
+<div class="sc" id="s4"><div class="cap" style="top:300px">
+<div class="h" style="font-size:92px">ما في فكة؟ 🚕<br><span class="y">حوّل الأجرة</span></div>
+<div class="row" style="margin-top:34px"><div class="tag" style="font-size:38px">📤 ابعته لكل حدا بيركب تاكسي</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:90px"><img class="chev" style="width:130px;height:130px" src="../chev-paper.svg">حوّل</div>
+<div style="margin-top:44px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc" style="font-size:28px;font-weight:600;margin-top:60px">حوّل أداة مساعدة وليست جهة مالية ولا تابعة لجوال باي أو بال باي</div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+const R=$('rain'), drops=[]; let s=7;
+const rnd=()=>{s=(s*9301+49297)%233280;return s/233280};
+for(let i=0;i<70;i++){const d=document.createElement('div');d.className='drop';R.appendChild(d);drops.push({x:rnd()*1180-50,y:rnd()*1920,v:1400+rnd()*700,el:d});}
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); el.style.opacity=Math.min(i,o); el.style.transform=`translateY(${(1-i)*60}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.25);$(id).style.opacity=e;$(id).style.transform=`scale(${.6+.4*e+.07*Math.sin(cl((t-a)/.45)*Math.PI)})`;}
+function ring(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e*(.75+.25*Math.sin((t-a)*8));}
+function setT(t){
+ const ra=(t<3.1||t>9)?1:.35;
+ for(const d of drops){const y=((d.y+d.v*t)%2000)-80; d.el.style.top=y+'px'; d.el.style.left=(d.x-y*.25)+'px'; d.el.style.opacity=ra;}
+ $('s1').style.opacity=1-ease((t-2.75)/.25);
+ $('hk').style.transform=`scale(${1+.07*Math.sin(cl(t/.45)*Math.PI)})`;
+ const f=ease(t/.35); $('tx').style.transform=`translateX(${(1-f)*-160}px) translateY(${Math.sin(t*18)*2}px)`;
+ pop('fr',t,0.3); $('m1').style.opacity=1; $('m1').style.transform='none'; if(t>0)pop('m1',t,-0.1); pop('m2',t,0.9);
+ const e2=ease((t-1.7)/.3); $('sp').style.opacity=e2; $('sp').style.transform=`translateX(-50%) scale(${1.3-.3*e2}) rotate(${-3*e2}deg)`;
+ show($('s2'),t,3.0,7.15); show($('s3'),t,6.85,9.0);
+ ring('r1',t,3.5); ring('r2',t,4.4); ring('r3',t,5.4);
+ const p=ease((t-3.1)/.4); $('ph').style.transform=`scale(${.9+.1*p})`;
+ pop('n1',t,7.25); pop('wl',t,7.75); pop('n2',t,8.25);
+ const e=ease((t-9.0)/.4); $('s4').style.opacity=e; $('s4').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
