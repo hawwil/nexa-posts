@@ -1,0 +1,76 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px;overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:70px;right:70px;top:250px;text-align:center}
+/* parcel */
+.box{position:absolute;left:50%;top:640px;width:420px;height:300px;margin-left:-210px}
+.bx{position:absolute;inset:0;background:#d9a066;border:6px solid #14202e;border-radius:18px;box-shadow:10px 10px 0 #14202e}
+.bx:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:70px;margin-left:-35px;background:#c4874b;border-left:5px solid #14202e;border-right:5px solid #14202e}
+.lid{position:absolute;left:-16px;right:-16px;top:-40px;height:60px;background:#e4b57f;border:6px solid #14202e;border-radius:14px}
+.lbl{position:absolute;left:36px;top:110px;width:120px;height:90px;background:#fff;border:4px solid #14202e;border-radius:10px;font-size:52px;display:flex;align-items:center;justify-content:center}
+.fee{position:absolute;right:-70px;top:-80px;background:#e5484d;color:#fff;border:5px solid #14202e;border-radius:24px;padding:8px 26px;font-size:46px;font-weight:900;box-shadow:8px 8px 0 #14202e;white-space:nowrap}
+.sms{position:absolute;left:100px;right:100px;top:1010px;background:#fff;border:5px solid #14202e;border-radius:40px 40px 40px 10px;box-shadow:10px 10px 0 #14202e;padding:24px 36px;opacity:0}
+.sms .from{font-size:30px;font-weight:800;color:#55657a;direction:ltr;text-align:right}
+.sms p{margin:8px 0 0;font-size:44px;font-weight:800;line-height:1.45}
+.sms p b{background:linear-gradient(transparent 55%,#ffc20e 55%)}
+.stamp{position:absolute;left:50%;top:1480px;white-space:nowrap;background:#e5484d;color:#fff;border:5px solid #14202e;border-radius:28px;padding:14px 40px;font-size:52px;font-weight:900;opacity:0}
+.cards{position:absolute;left:100px;right:100px;top:680px;display:flex;flex-direction:column;gap:40px}
+.cd{display:flex;align-items:center;gap:28px;background:#fff;border:5px solid #14202e;border-radius:36px;box-shadow:10px 10px 0 #14202e;padding:28px 36px;opacity:0}
+.cd i{font-style:normal;font-size:76px}
+.cd b{display:block;font-size:52px;font-weight:900;line-height:1.3}
+.cd small{display:block;font-size:34px;font-weight:700;color:#55657a}
+.row{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.st{border-radius:30px;padding:22px 30px;font-size:54px;text-align:center;font-weight:900;opacity:0;border:5px solid #14202e;box-shadow:8px 8px 0 #14202e}
+.st.no{background:#fff;color:#e5484d}.st.ok{background:#14202e;color:#fff}
+</style><link rel="stylesheet" href="../theme-paper.css"></head><body><div class="bg"></div>
+<!-- S1 hook 0-3 -->
+<div class="sc" id="s1" style="opacity:1"><div class="cap">
+<div class="h" id="hk" style="font-size:92px">طردك جاهز…<br><span class="y">بس ادفع 5 ₪؟</span> 🚩</div></div>
+<div class="box" id="bx"><div class="bx"></div><div class="lid"></div><div class="lbl">📦</div><div class="fee" id="fe">رسوم توصيل 5 ₪</div></div>
+<div class="sms" id="sm"><div class="from">+970 59 771 4410</div>
+<p>مبروك 🎉 اسمك طلع بكشف الطرود الغذائية. <b>حوّل 5 ₪ رسوم توصيل</b> خلال ساعة وإلا بينلغى ⏰</p></div>
+<div class="stamp" id="sp">🚩 مساعدة بتطلب نقود = نصب</div>
+</div>
+<!-- S2 3-7.5 -->
+<div class="sc" id="s2"><div class="cap">
+<div class="h" style="font-size:84px">3 علامات <span class="y">النصب</span> 👇</div></div>
+<div class="cards">
+<div class="cd" id="c1"><i>💸</i><div><b>بيطلب نقود أو رسوم</b><small>المساعدة الحقيقية ببلاش</small></div></div>
+<div class="cd" id="c2"><i>⏰</i><div><b>«خلال ساعة وإلا بينلغى»</b><small>الاستعجال عشان ما تفكّر</small></div></div>
+<div class="cd" id="c3"><i>📱</i><div><b>رقم جوال عادي</b><small>مش جهة رسمية ولا رابط موثوق</small></div></div>
+</div></div>
+<!-- S3 7.5-9 -->
+<div class="sc" id="s3"><div class="cap">
+<div class="h" style="font-size:84px">بدك تتأكّد؟</div></div>
+<div class="cards" style="top:700px;gap:60px">
+<div class="st ok" id="t1">✓ رابط المؤسسة الرسمي بس</div>
+<div class="st no" id="t2">✕ ولا شيكل لرقم من رسالة</div>
+</div></div>
+<!-- S4 end 9-11 -->
+<div class="sc" id="s4"><div class="cap" style="top:290px">
+<div class="h" style="font-size:90px">طرد برسوم؟ 📦<br><span class="y">لا تحوّل ولا شيكل</span></div>
+<div class="row" style="margin-top:34px"><div class="tag" style="font-size:38px">📤 ابعته لأهلك وللكبار</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:80px"><img class="chev" style="width:130px;height:130px" src="../chev-paper.svg">حوّل</div>
+<div style="margin-top:40px;font-size:38px;font-weight:800">روابط المساعدات الموثوقة بمكان واحد</div>
+<div style="margin-top:34px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc" style="font-size:28px;font-weight:600;margin-top:50px">حوّل أداة مساعدة وليست جهة مالية ولا تابعة لجوال باي أو بال باي</div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); el.style.opacity=Math.min(i,o); el.style.transform=`translateY(${(1-i)*60}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.25);$(id).style.opacity=e;$(id).style.transform=`scale(${.6+.4*e+.07*Math.sin(cl((t-a)/.45)*Math.PI)})`;}
+function slide(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e;$(id).style.transform=`translateX(${(1-e)*-120}px)`;}
+function setT(t){
+ $('s1').style.opacity=1-ease((t-2.75)/.25);
+ $('hk').style.transform=`scale(${1+.07*Math.sin(cl(t/.45)*Math.PI)})`;
+ const b=ease(t/.35); $('bx').style.transform=`scale(${.85+.15*b}) rotate(${Math.sin(t*6)*1.5}deg)`;
+ $('fe').style.transform=`rotate(${4+Math.sin(t*9)*3}deg) scale(${1+.05*Math.sin(t*9)})`;
+ const s=ease((t-.3)/.3); $('sm').style.opacity=s; $('sm').style.transform=`translateY(${(1-s)*50}px)`;
+ const e2=ease((t-1.8)/.3); $('sp').style.opacity=e2; $('sp').style.transform=`translateX(-50%) scale(${1.3-.3*e2}) rotate(${-3*e2}deg)`;
+ show($('s2'),t,3.0,7.6); slide('c1',t,3.4); slide('c2',t,4.5); slide('c3',t,5.6);
+ show($('s3'),t,7.4,9.05); pop('t1',t,7.7); pop('t2',t,8.2);
+ const e=ease((t-9.0)/.4); $('s4').style.opacity=e; $('s4').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
