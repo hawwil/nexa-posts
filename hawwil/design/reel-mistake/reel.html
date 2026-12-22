@@ -1,0 +1,79 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px;overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:70px;right:70px;top:250px;text-align:center}
+/* phone with lock-screen notification */
+.phone{position:absolute;left:50%;top:640px;width:640px;height:560px;margin-left:-320px;background:#0f1c2e;border-radius:70px 70px 0 0;padding:34px 30px 0;box-shadow:0 16px 0 rgba(15,28,46,.18)}
+.scr{position:absolute;left:26px;right:26px;top:26px;bottom:0;border-radius:50px 50px 0 0;background:linear-gradient(180deg,#2b4a78,#16263d)}
+.clock{position:absolute;left:0;right:0;top:36px;text-align:center;color:#fff;font-size:96px;font-weight:800;direction:ltr;line-height:1}
+.nt{position:absolute;left:26px;right:26px;top:180px;background:rgba(255,255,255,.94);border-radius:34px;padding:20px 28px;opacity:0}
+.nt .from{font-size:28px;font-weight:800;color:#55657a;direction:ltr;text-align:right}
+.nt p{margin-top:4px;font-size:40px;font-weight:800;line-height:1.4;color:#0f1c2e}
+.nt p b{color:#1f9d55}
+.call{position:absolute;left:110px;right:110px;top:1240px;background:#fff;border-radius:40px 40px 10px 40px;padding:24px 34px;box-shadow:0 14px 0 rgba(15,28,46,.16);opacity:0}
+.call .from{font-size:30px;font-weight:800;color:#55657a}
+.call p{margin-top:4px;font-size:44px;font-weight:800;line-height:1.45}
+.stamp{position:absolute;left:50%;top:1500px;white-space:nowrap;background:#e5484d;color:#fff;border:5px solid #0f1c2e;border-radius:28px;padding:14px 40px;font-size:52px;font-weight:900;opacity:0}
+.tips{position:absolute;left:90px;right:90px;top:620px;display:flex;flex-direction:column;gap:56px}
+.tip{background:#fff;border-radius:40px;padding:36px 38px;display:flex;align-items:center;gap:30px;box-shadow:0 14px 0 rgba(15,28,46,.16);opacity:0}
+.tip .n{flex:none;width:120px;height:120px;border-radius:32px;background:#0f1c2e;display:flex;align-items:center;justify-content:center;font-size:66px}
+.tip b{display:block;font-size:50px;font-weight:900;line-height:1.3}
+.tip small{display:block;font-size:34px;font-weight:700;color:#55657a;line-height:1.4}
+.cards{position:absolute;left:100px;right:100px;top:700px;display:flex;flex-direction:column;gap:60px;align-items:center}
+.st{border-radius:30px;padding:24px 36px;font-size:56px;text-align:center;font-weight:900;opacity:0;box-shadow:0 14px 0 rgba(15,28,46,.16)}
+.st.no{background:#fff;color:#e5484d}.st.ok{background:#0f1c2e;color:#fff}
+.row{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+</style><link rel="stylesheet" href="../theme-sun.css"></head><body><div class="bg"></div>
+<!-- S1 hook 0-3 -->
+<div class="sc" id="s1" style="opacity:1"><div class="cap">
+<div class="h" id="hk" style="font-size:96px">«حوّلتلك بالغلط…<br><span class="y">رجّعهم!»</span> 🚩</div></div>
+<div class="phone" id="ph"><div class="scr"><div class="clock">9:41</div>
+<div class="nt" id="nt"><div class="from">+970 59 662 1875</div>
+<p>تم إيداع <b>100.00 ₪</b> في محفظتك ✅</p></div></div></div>
+<div class="call" id="cl"><div class="from">📞 رقم غريب</div>
+<p>يا أخي حوّلتلك 100 بالغلط… رجّعهم الله يرضى عليك 🙏</p></div>
+<div class="stamp" id="sp">🚩 الرسالة ممكن تكون مزوّرة</div>
+</div>
+<!-- S2 3-7.6 -->
+<div class="sc" id="s2"><div class="cap">
+<div class="h" style="font-size:84px">قبل ما <span class="y">ترجّع</span> شيكل 👇</div></div>
+<div class="tips">
+<div class="tip" id="t1"><div class="n">👛</div><div><b>افتح محفظتك إنت</b><small>الرصيد زاد فعلاً؟ ولا بس رسالة؟</small></div></div>
+<div class="tip" id="t2"><div class="n">📩</div><div><b>مين باعت الرسالة؟</b><small>جوال باي أو بال باي نفسها… مش رقم جوال</small></div></div>
+<div class="tip" id="t3"><div class="n">☎️</div><div><b>وصلت فعلاً؟</b><small>رجّعها عن طريق خدمة الزبائن… مش لرقم جديد</small></div></div>
+</div></div>
+<!-- S3 7.5-9 -->
+<div class="sc" id="s3"><div class="cap">
+<div class="h" style="font-size:84px">صدّق مين؟</div></div>
+<div class="cards">
+<div class="st ok" id="c1">✓ رصيدك بمحفظتك</div>
+<div class="st no" id="c2">✕ رسالة من رقم عادي</div>
+</div></div>
+<!-- S4 end 9-11 -->
+<div class="sc" id="s4"><div class="cap" style="top:290px">
+<div class="h" style="font-size:86px">«حوّلتلك بالغلط»؟<br><span class="y">افتح محفظتك أول</span></div>
+<div class="row" style="margin-top:34px"><div class="tag" style="font-size:38px">📤 ابعته لأهلك وللكبار</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:90px"><img class="chev" style="width:130px;height:130px" src="../chev-dark.svg">حوّل</div>
+<div style="margin-top:40px;font-size:38px;font-weight:800">حوّل ما بيطلب الرقم السري أبداً</div>
+<div style="margin-top:34px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc" style="font-size:28px;font-weight:600;margin-top:50px">حوّل أداة مساعدة وليست جهة مالية ولا تابعة لجوال باي أو بال باي</div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); el.style.opacity=Math.min(i,o); el.style.transform=`translateY(${(1-i)*60}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.25);$(id).style.opacity=e;$(id).style.transform=`scale(${.6+.4*e+.07*Math.sin(cl((t-a)/.45)*Math.PI)})`;}
+function slide(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e;$(id).style.transform=`translateX(${(1-e)*-120}px)`;}
+function setT(t){
+ $('s1').style.opacity=1-ease((t-2.75)/.25);
+ $('hk').style.transform=`scale(${1+.07*Math.sin(cl(t/.45)*Math.PI)})`;
+ const b=ease(t/.35); $('ph').style.transform=`translateY(${(1-b)*80}px)`;
+ const n=1; $('nt').style.opacity=n; $('nt').style.transform=`translateY(${(1-n)*-40}px) rotate(${Math.sin(cl(t/.6)*Math.PI*4)*2}deg)`;
+ const c=ease((t-.6)/.3); $('cl').style.opacity=c; $('cl').style.transform=`translateY(${(1-c)*50}px)`;
+ const e2=ease((t-1.8)/.3); $('sp').style.opacity=e2; $('sp').style.transform=`translateX(-50%) scale(${1.3-.3*e2}) rotate(${-3*e2}deg)`;
+ show($('s2'),t,3.0,7.6); slide('t1',t,3.4); slide('t2',t,4.5); slide('t3',t,5.6);
+ show($('s3'),t,7.4,9.05); pop('c1',t,7.7); pop('c2',t,8.2);
+ const e=ease((t-9.0)/.4); $('s4').style.opacity=e; $('s4').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
