@@ -33,6 +33,7 @@ Content pillars: (1) how-to and tips (one feature per piece), (2) real daily sit
 - Sizes: post 1080x1350, story 1080x1920, reel 1080x1920 MP4 H.264 yuv420p, 12-20 s, 30 fps.
 - Reels: animated HTML timeline rendered frame by frame (same approach as `design/apps/render.py`), with an original synth track (`design/apps/music.py`), muxed in. Reels must always have sound. Keep text inside safe zone (top 250px, bottom 350px free). Schedule as instagramData type REEL, isAiGenerated false.
 - After rendering, look at every frame/PNG and fix clipped or overflowing Arabic text.
+- POLL STORIES (owner, Dec 23, 2026): never draw a dashed/outlined slot for the poll sticker (Instagram Lite's sticker is bigger and the outline shows around it). Leave plain empty space, about 400px tall and full width, and keep all text above y≈1700 so the bottom UI does not cover it.
 - VARIETY RULE (owner, Dec 8, 2026): the page looked copy-pasted (everything navy, same layout). Rotate looks so the grid feels fresh:
   - Looks: "شمس" yellow bg + navy text + white cards + navy boxed highlight (`design/theme-sun.css`, logo `chev-dark.svg`); "ورق" off-white paper + navy ink + yellow marker highlight + outlined cards with hard shadow (`design/theme-paper.css`, logo `chev-paper.svg`); "ليل" the old navy look (base.css only), at most 1-2 times a week. Link the theme CSS AFTER the page's own <style> so it overrides it.
   - Never the same look two days in a row for reels, and story/post/reel of the same day each use a different look.
