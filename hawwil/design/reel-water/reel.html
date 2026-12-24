@@ -1,0 +1,86 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+body{height:1920px;overflow:hidden}
+.sc{position:absolute;inset:0;opacity:0}
+.cap{position:absolute;left:70px;right:70px;top:250px;text-align:center}
+/* water truck illustration */
+.truck{position:absolute;left:110px;top:640px;width:860px;height:430px}
+.tank{position:absolute;right:40px;top:40px;width:560px;height:250px;border-radius:125px;background:linear-gradient(180deg,#5aa9e6,#2f6fb4);border:7px solid #0f1c2e}
+.tank:after{content:"💧 مي حلوة";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:62px;font-weight:900;color:#fff}
+.cab{position:absolute;left:30px;top:110px;width:230px;height:200px;border-radius:40px 70px 14px 14px;background:#fff;border:7px solid #0f1c2e}
+.cab:before{content:"";position:absolute;left:24px;top:24px;width:110px;height:80px;border-radius:18px 40px 8px 8px;background:#bfe0ff;border:5px solid #0f1c2e}
+.chassis{position:absolute;left:20px;right:20px;top:300px;height:34px;border-radius:12px;background:#0f1c2e}
+.wh{position:absolute;top:300px;width:120px;height:120px;border-radius:50%;background:#0f1c2e;border:22px solid #33435a}
+.drop{position:absolute;width:26px;height:36px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#2f6fb4}
+.gal{position:absolute;bottom:0;width:120px;height:150px;border-radius:22px;background:#fff;border:6px solid #0f1c2e}
+.gal:before{content:"";position:absolute;left:34px;top:-30px;width:40px;height:30px;border-radius:8px 8px 0 0;background:#0f1c2e}
+.bub{position:absolute;left:110px;right:110px;background:#fff;border-radius:40px;padding:20px 32px;box-shadow:0 14px 0 rgba(15,28,46,.16);opacity:0}
+.bub .from{font-size:30px;font-weight:800;color:#55657a}
+.bub p{font-size:46px;font-weight:800;line-height:1.4}
+.bub.me{background:#0f1c2e;color:#fff}.bub.me .from{color:#ffc20e}
+.stamp{position:absolute;left:50%;top:1500px;white-space:nowrap;background:#e5484d;color:#fff;border:5px solid #0f1c2e;border-radius:28px;padding:14px 40px;font-size:52px;font-weight:900;opacity:0}
+.phone{position:absolute;left:50%;width:640px;margin-left:-320px;border-radius:48px;overflow:hidden;border:8px solid #0f1c2e;background:#f3f5f8;box-shadow:0 16px 0 rgba(15,28,46,.18)}
+.phone img{display:block;width:100%;position:relative}
+.ring{position:absolute;border:8px solid #e5484d;border-radius:30px;opacity:0}
+.chips{position:absolute;left:0;right:0;display:flex;justify-content:center;gap:24px}
+.st{border-radius:30px;padding:20px 34px;font-size:48px;text-align:center;font-weight:900;opacity:0;box-shadow:0 14px 0 rgba(15,28,46,.16)}
+.st.no{background:#fff;color:#e5484d}.st.ok{background:#0f1c2e;color:#fff}
+.row{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+</style><link rel="stylesheet" href="../theme-sun.css"></head><body><div class="bg"></div>
+<!-- S1 hook 0-3 -->
+<div class="sc" id="s1" style="opacity:1"><div class="cap">
+<div class="h" id="hk" style="font-size:100px">تنك المي وصل! 💧<br><span class="y">وما معك فكة</span></div></div>
+<div class="truck" id="tr"><div class="tank"></div><div class="cab"></div><div class="chassis"></div>
+<div class="wh" style="left:80px"></div><div class="wh" style="left:470px"></div><div class="wh" style="left:650px"></div>
+<div class="drop" id="d1" style="left:560px;top:300px"></div><div class="drop" id="d2" style="left:600px;top:300px"></div></div>
+<div class="bub" id="b1" style="top:1130px;margin-left:220px"><div class="from">🚚 بيّاع المي</div><p>الحساب 20 شيكل يا عمي</p></div>
+<div class="bub me" id="b2" style="top:1310px;margin-right:220px"><div class="from">إنت</div><p>معي ورقة 100 بس… 😕</p></div>
+<div class="stamp" id="sp">⏳ والتنك ما بيستنّى!</div>
+</div>
+<!-- S2 3-6.6 -->
+<div class="sc" id="s2"><div class="cap">
+<div class="h" style="font-size:84px"><span class="y">حوّله</span> الـ20… بدون فكة</div></div>
+<div class="phone" style="top:520px;height:880px"><img src="../../assets/shot2_form.png" style="top:-23px">
+<div class="ring" id="r1" style="left:4px;top:0px;width:616px;height:128px"></div>
+<div class="ring" id="r2" style="left:4px;top:396px;width:616px;height:232px"></div>
+<div class="ring" id="r3" style="left:4px;top:766px;width:616px;height:112px"></div></div>
+<div class="chips" style="top:1480px"><div class="st ok" id="g1">📶 بدون إنترنت</div><div class="st ok" id="g2">جوال باي · بال باي</div></div>
+</div>
+<!-- S3 6.6-9 -->
+<div class="sc" id="s3"><div class="cap">
+<div class="h" style="font-size:80px">واحفظه ⭐<br><span class="y">للتنك الجاي</span></div></div>
+<div class="phone" style="top:720px;height:420px"><img src="../../assets/shot2_form.png" style="top:-10px">
+<div style="position:absolute;left:335px;top:152px;width:250px;height:50px;background:#fff;display:flex;align-items:center;padding-right:14px;font-size:27px;font-weight:800;color:#14202e;direction:rtl">أبو محمد المي</div>
+<div class="ring" id="rg" style="left:18px;top:148px;width:92px;height:100px"></div></div>
+<div class="chips" style="top:1240px"><div class="st ok" id="c1">المرة الجاية: كبسة وحدة 👆</div></div>
+</div>
+<!-- S4 end 9-11 -->
+<div class="sc" id="s4"><div class="cap" style="top:290px">
+<div class="h" style="font-size:90px">تنك المي ما بيستنّى…<br><span class="y">حوّل وخلصت</span> 💧</div>
+<div class="row" style="margin-top:34px"><div class="tag" style="font-size:38px">📤 ابعته لجيرانك</div></div>
+<div class="chip" style="justify-content:center;font-size:110px;gap:28px;margin-top:90px"><img class="chev" style="width:130px;height:130px" src="../chev-dark.svg">حوّل</div>
+<div style="margin-top:40px;font-size:38px;font-weight:800">الكود جاهز… بدون نت · مجاني</div>
+<div style="margin-top:34px"><span class="btn" style="font-size:42px;padding:18px 46px">🔗 الرابط بالبايو</span></div>
+<div class="disc" style="font-size:28px;font-weight:600;margin-top:50px">حوّل أداة مساعدة وليست جهة مالية ولا تابعة لجوال باي أو بال باي</div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x)), ease=x=>1-Math.pow(1-cl(x),3);
+function show(el,t,a,b){const i=ease((t-a)/.3), o=1-ease((t-(b-.3))/.3); el.style.opacity=Math.min(i,o); el.style.transform=`translateY(${(1-i)*60}px)`;}
+function pop(id,t,a){const e=ease((t-a)/.25);$(id).style.opacity=e;$(id).style.transform=`scale(${.6+.4*e+.07*Math.sin(cl((t-a)/.45)*Math.PI)})`;}
+function ring(id,t,a){const e=ease((t-a)/.3);$(id).style.opacity=e*(.75+.25*Math.sin((t-a)*8));}
+function setT(t){
+ $('s1').style.opacity=1-ease((t-2.75)/.25);
+ $('hk').style.transform=`scale(${1+.07*Math.sin(cl(t/.45)*Math.PI)})`;
+ // truck drives in fast, idles, then starts leaving after stamp
+ const tin=ease(t/.4), tout=Math.pow(cl((t-2.0)/1.0),2);
+ $('tr').style.transform=`translateX(${(1-tin)*260 + tout*-420}px) translateY(${Math.sin(t*30)*2}px)`;
+ for(const [id,o] of [['d1',0],['d2',.35]]){const p=((t+o)%0.7)/0.7; $(id).style.transform=`translateY(${p*110}px)`; $(id).style.opacity=1-p;}
+ const a=1; $('b1').style.opacity=a; $('b1').style.transform=`translateY(${(1-a)*40}px)`;
+ const c=ease((t-.5)/.3); $('b2').style.opacity=c; $('b2').style.transform=`translateY(${(1-c)*50}px)`;
+ const e2=ease((t-1.6)/.3); $('sp').style.opacity=e2; $('sp').style.transform=`translateX(-50%) scale(${1.3-.3*e2}) rotate(${-3*e2}deg)`;
+ show($('s2'),t,3.0,6.7); ring('r1',t,3.4); ring('r2',t,4.2); ring('r3',t,5.0); pop('g1',t,5.6); pop('g2',t,5.9);
+ show($('s3'),t,6.5,9.05); ring('rg',t,7.0); pop('c1',t,7.8);
+ const e=ease((t-9.0)/.4); $('s4').style.opacity=e; $('s4').style.transform=`scale(${.92+.08*e})`;
+}
+setT(0);
+</script></body></html>
