@@ -27,7 +27,7 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - Sizes: post 1080x1350, story 1080x1920.
 - Reels: animated HTML timeline (`setT(t)`) captured with Playwright, piped to ffmpeg (see `design/apps/render.py`), plus an original synth track from `design/apps/music.py` muxed with `-c:v copy`. Reels must always have sound (owner's rule). Schedule as instagramData type REEL.
 - Colors: background #06040c, text #f5f0ff, purple #7c3aed → #a855f7, accent #c084fc, muted #a99bc7.
-- Logo band (owner's rule, Dec 26, 2026): the logo must be SMALL and FULLY visible, never cropped at the edges. Use the `.logo` class from `base2.css` as is (850px wide, top 40px, height 280px, feathered, screen blend); never override it with bigger sizes or negative tops. Content starts at ~360px.
+- Logo band (owner's rule, Dec 26, 2026): the logo must be SMALL and FULLY visible, never cropped at the edges. Use the `.logo` class from `base2.css` as is (850px wide, top 40px, height 280px, feathered, screen blend so there is NO black box/frame around the logo; owner approved this look); never override it with bigger sizes or negative tops. Content starts at ~360px.
 - Layout: right-aligned RTL, 80px side margins, logo band at top, pill tag, big headline,
   one supporting line, content in rounded translucent purple cards, footer line with CTA/info left and @nexa.ryx.
 - `base2.css` is the shared stylesheet; `gen.py` builds a numbered carousel; `p1.html`, `p2.html`, `story.html` are references.
