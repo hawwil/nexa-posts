@@ -71,3 +71,4 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - 2026-12-26: New profile picture options in the approved style (no black frame): `posts/profile/profile-nexa.png` (wordmark) and `posts/profile/profile-x.png` (X mark).
 - 2026-12-26: Owner chose the wordmark profile picture (`posts/profile/profile-nexa.png`).
 - 2026-12-26: Profile picture v2 (`posts/profile/profile-nexa-v2.png`) removes faint tagline remnants. Same approved logo look applied to the website nexa-ps.com (hero logo-wide.jpg, icons, share image) via repo nexa-sites/nexa-site.zip.
+- 2026-12-26: Website nexa-ps.com apps section rebuilt: all six apps (صلاتي, حوّل, NEXA Scan, NEXA PDF Studio, أرقامي, بطاريتي) as showcase cards with real screenshots; wording made general, not Gaza-only. Site font switched to Cairo.
