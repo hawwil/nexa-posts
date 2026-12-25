@@ -27,7 +27,8 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - Sizes: post 1080x1350, story 1080x1920.
 - Reels: animated HTML timeline (`setT(t)`) captured with Playwright, piped to ffmpeg (see `design/apps/render.py`), plus an original synth track from `design/apps/music.py` muxed with `-c:v copy`. Reels must always have sound (owner's rule). Schedule as instagramData type REEL.
 - Colors: background #06040c, text #f5f0ff, purple #7c3aed → #a855f7, accent #c084fc, muted #a99bc7.
-- Layout: right-aligned RTL, 80px side margins, logo band at top (`logo.png`, faded with mask), pill tag, big headline,
+- Logo band (owner's rule, Dec 26, 2026): the logo must be SMALL and FULLY visible, never cropped at the edges. Use the `.logo` class from `base2.css` as is (850px wide, top 40px, height 280px, feathered, screen blend); never override it with bigger sizes or negative tops. Content starts at ~360px.
+- Layout: right-aligned RTL, 80px side margins, logo band at top, pill tag, big headline,
   one supporting line, content in rounded translucent purple cards, footer line with CTA/info left and @nexa.ryx.
 - `base2.css` is the shared stylesheet; `gen.py` builds a numbered carousel; `p1.html`, `p2.html`, `story.html` are references.
 - After rendering, look at every PNG and fix clipped text (gradient-clipped headlines need padding-bottom) before publishing.
@@ -66,3 +67,4 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - 2026-11-23: Launch of app-development service. Scheduled: teaser story (Nov 24 10:00, `posts/2026-11-24-apps-story.png`), reel with original music (Nov 25 18:00, `posts/2026-11-25-apps-reel.mp4`, took the freed contest-story slot), post (Nov 28 18:00, `posts/2026-11-28-apps-post.png`; owner should pin it). Sources in `design/apps/`.
 - 2026-12-25: Redesigned the "من نحن" highlight: 4 stories (who we are, 3 services, our apps حوّل/صلاتي/NEXA Scan on nexa-ps.com, why NEXA + contact) and an X-mark highlight cover. Files in `posts/highlight-about/`, source `design/about/gen.py`. Owner adds them to the highlight by hand.
 - 2026-12-26: New caption rules adopted (search words first line, 3-5 hashtags, alt text, location). Designed "بدك اشتراك وما عندك فيزا؟" post (`posts/2026-12-26-no-visa.png`, `design/visa/post.html`), handed to owner for manual posting. Owner asked to check page fto.1999q (free ads) audience country and terms before preparing an ad.
+- 2026-12-26: Logo band made smaller and fully visible in `base2.css` for all designs (owner said it was too big and cut off). No-visa post re-rendered: `posts/2026-12-26-no-visa-v2.png`.
