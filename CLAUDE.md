@@ -69,3 +69,4 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - 2026-12-26: New caption rules adopted (search words first line, 3-5 hashtags, alt text, location). Designed "بدك اشتراك وما عندك فيزا؟" post (`posts/2026-12-26-no-visa.png`, `design/visa/post.html`), handed to owner for manual posting. Owner asked to check page fto.1999q (free ads) audience country and terms before preparing an ad.
 - 2026-12-26: Logo band made smaller and fully visible in `base2.css` for all designs (owner said it was too big and cut off). No-visa post re-rendered: `posts/2026-12-26-no-visa-v2.png`.
 - 2026-12-26: New profile picture options in the approved style (no black frame): `posts/profile/profile-nexa.png` (wordmark) and `posts/profile/profile-x.png` (X mark).
+- 2026-12-26: Owner chose the wordmark profile picture (`posts/profile/profile-nexa.png`).
