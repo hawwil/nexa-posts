@@ -32,6 +32,14 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - `base2.css` is the shared stylesheet; `gen.py` builds a numbered carousel; `p1.html`, `p2.html`, `story.html` are references.
 - After rendering, look at every PNG and fix clipped text (gradient-clipped headlines need padding-bottom) before publishing.
 
+## Caption and post rules (from Dec 26, 2026, replace the old 6-10 hashtags rule)
+- First line of every caption carries the words people actually search for (e.g. "تفعيل اشتراكات رقمية في فلسطين بدون فيزا").
+- 3 to 5 specific hashtags only, at the end.
+- Alt text for every image (Metricool `mediaAltText`, or Instagram > Advanced settings > Accessibility when posted by hand).
+- Location: غزة or فلسطين (Instagram app only; Metricool cannot set it).
+- Since Dec 13, 2026 the free Metricool plan hit its monthly publishing limit: prepare files + caption + alt text, and the owner posts by hand unless Metricool publishing works again.
+- All NEXA page work happens in the owner's dedicated NEXA chat (not mixed with حوّل or other projects).
+
 ## Standing rules from the owner
 - NO contests. Never schedule, design or mention a contest/giveaway (no contest posts, stories, reminders, result posts, or contest plugs in captions), unless he asks again. (Nov 23, 2026)
 
@@ -57,3 +65,4 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - 2026-11-23: Owner said: no more contest posts. Unscheduled (set to draft) the contest 2 last-chance story (Nov 25). Month-thanks post (Nov 29) swapped the "more contests" option for "paid apps" (image `posts/2026-11-29-month-thanks-v2.png` + caption). Contest 2 post (Nov 20) and reminder story (Nov 21) were already live; no contest 2 result post.
 - 2026-11-23: Launch of app-development service. Scheduled: teaser story (Nov 24 10:00, `posts/2026-11-24-apps-story.png`), reel with original music (Nov 25 18:00, `posts/2026-11-25-apps-reel.mp4`, took the freed contest-story slot), post (Nov 28 18:00, `posts/2026-11-28-apps-post.png`; owner should pin it). Sources in `design/apps/`.
 - 2026-12-25: Redesigned the "من نحن" highlight: 4 stories (who we are, 3 services, our apps حوّل/صلاتي/NEXA Scan on nexa-ps.com, why NEXA + contact) and an X-mark highlight cover. Files in `posts/highlight-about/`, source `design/about/gen.py`. Owner adds them to the highlight by hand.
+- 2026-12-26: New caption rules adopted (search words first line, 3-5 hashtags, alt text, location). Designed "بدك اشتراك وما عندك فيزا؟" post (`posts/2026-12-26-no-visa.png`, `design/visa/post.html`), handed to owner for manual posting. Owner asked to check page fto.1999q (free ads) audience country and terms before preparing an ad.
