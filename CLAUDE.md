@@ -27,6 +27,7 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - Sizes: post 1080x1350, story 1080x1920.
 - Reels: animated HTML timeline (`setT(t)`) captured with Playwright, piped to ffmpeg (see `design/apps/render.py`), plus an original synth track from `design/apps/music.py` muxed with `-c:v copy`. Reels must always have sound (owner's rule). Schedule as instagramData type REEL.
 - Colors: background #06040c, text #f5f0ff, purple #7c3aed → #a855f7, accent #c084fc, muted #a99bc7.
+- OFFICIAL LOGO (owner's rule, Dec 27, 2026, never forget): `design/logo-official.png` = white "NEXA" with a glowing purple X and "DIGITAL SERVICES" under it, on dark purple. No "SOFTWARE • TOOLS • SOLUTIONS" line and no smoke. Use this file for every new design, reel and asset (screen blend + radial mask so no box shows). Never redraw or alter it.
 - Logo band (owner's rule, Dec 26, 2026): the logo must be SMALL and FULLY visible, never cropped at the edges. Use the `.logo` class from `base2.css` as is (850px wide, top 40px, height 280px, feathered, screen blend so there is NO black box/frame around the logo; owner approved this look); never override it with bigger sizes or negative tops. Content starts at ~360px.
 - Layout: right-aligned RTL, 80px side margins, logo band at top, pill tag, big headline,
   one supporting line, content in rounded translucent purple cards, footer line with CTA/info left and @nexa.ryx.
@@ -74,3 +75,4 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - 2026-12-26: Website nexa-ps.com apps section rebuilt: all six apps (صلاتي, حوّل, NEXA Scan, NEXA PDF Studio, أرقامي, بطاريتي) as showcase cards with real screenshots; wording made general, not Gaza-only. Site font switched to Cairo.
 - 2026-12-27: Iltizamati (التزاماتي) teaser: 13s reel with original music (`posts/2026-12-28-iltizamati-teaser.mp4`) + story (`posts/2026-12-28-iltizamati-teaser-story.png`), sources `design/iltizamati/`. Demo data only, app screen blurred with a lock. Handed to owner for manual posting.
 - 2026-12-27: Iltizamati teaser v2: 27s reel (`posts/2026-12-28-iltizamati-teaser-v2.mp4`, sources `design/iltizamati/reel2.html`, `music2.py`): hook, bills with live total, pain questions, blurred app with spotlight features (fixed obligations, paid/remaining, months, PIN+fingerprint lock), full logo with tagline at the end.
+- 2026-12-27: Owner set his official logo (`design/logo-official.png`). Iltizamati teaser v3 (`posts/2026-12-28-iltizamati-teaser-v3.mp4`) ends with it.
