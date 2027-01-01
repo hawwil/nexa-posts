@@ -43,6 +43,7 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - All NEXA page work happens in the owner's dedicated NEXA chat (not mixed with حوّل or other projects).
 
 ## Standing rules from the owner
+- Website nexa-ps.com apps order (Jan 1, 2027): صلاتي first, حوّل second; every NEW app goes right after them (3rd) and the rest move down. Apps section is a horizontal swipe carousel (one card per app: 3 screenshots on top, info below), not a long vertical list.
 - NO contests. Never schedule, design or mention a contest/giveaway (no contest posts, stories, reminders, result posts, or contest plugs in captions), unless he asks again. (Nov 23, 2026)
 
 ## Owner's tasks (remind him when relevant)
@@ -80,3 +81,4 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - 2027-01-01: Zain reel v2 (`posts/2027-01-01-zain-reel-v2.mp4`): opens with the real app splash + real home screen the owner sent. Owner asked for this one WITHOUT sound (one-off exception; he adds music in Instagram himself).
 - 2027-01-01: Zain story v2 (`posts/2027-01-01-zain-story-v2.png`, `design/zain/story2.html`): real home screen + try-on, softer logo mask.
 - 2027-01-01: Zain story v3 (`posts/2027-01-01-zain-story-v3.png`): owner's two real screens (splash + home) in the phones.
+- 2027-01-01: nexa-ps.com apps section turned into a horizontal carousel with arrows and dots; Zain Optics moved to 3rd (after صلاتي, حوّل).
