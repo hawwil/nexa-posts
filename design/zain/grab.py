@@ -1,0 +1,10 @@
+import asyncio,sys
+from playwright.async_api import async_playwright
+async def main(ts):
+    async with async_playwright() as p:
+        b=await p.chromium.launch(args=['--allow-file-access-from-files']); pg=await b.new_page(viewport={'width':1080,'height':1920})
+        pg.on('pageerror',lambda e:print('ERR',e))
+        await pg.goto('file:///home/claude/zreel/reel.html'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(600)
+        for t in ts: await pg.evaluate(f'setT({t})'); await pg.screenshot(path=f'/home/claude/zreel/k_{t}.png')
+        await b.close()
+asyncio.run(main([float(x) for x in sys.argv[1:]]))

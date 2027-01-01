@@ -1,0 +1,76 @@
+<html dir="rtl" lang="ar"><head><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#06040c;color:#f5f0ff;font-family:Cairo}
+.glow{position:absolute;border-radius:50%;filter:blur(170px)}
+#g1{width:950px;height:950px;background:#7c3aed;left:65px;top:560px;opacity:.35}
+#g2{width:700px;height:700px;background:#b91c1c;left:190px;top:700px;opacity:0}
+.t{position:absolute;left:0;right:0;text-align:center;font-weight:900;opacity:0;padding:0 70px}
+.gr{background:linear-gradient(90deg,#e9d5ff,#a855f7);-webkit-background-clip:text;color:transparent;display:inline-block;padding-bottom:18px}
+#h1{top:640px;font-size:130px}
+#h2{top:840px;font-size:76px;line-height:1.35}
+#pill{position:absolute;left:50%;top:560px;transform:translateX(-50%);padding:14px 44px;border-radius:60px;background:rgba(124,58,237,.3);border:2px solid rgba(192,132,252,.6);font-size:50px;font-weight:800;color:#e9d5ff;opacity:0;white-space:nowrap}
+#zic{position:absolute;left:50%;top:700px;width:300px;height:300px;margin-left:-150px;border-radius:70px;background:url(zicon.png) center/cover;box-shadow:0 30px 90px rgba(185,28,28,.55);opacity:0}
+#zt{top:1050px;font-size:110px}
+#ph{position:absolute;left:50%;top:520px;width:620px;height:1320px;margin-left:-310px;border-radius:84px;padding:12px;background:#0d0a16;border:3px solid #3b2a63;box-shadow:0 0 0 10px #171024,0 40px 140px rgba(124,58,237,.55);opacity:0}
+.scr{position:absolute;inset:12px;border-radius:72px;overflow:hidden;background:#fff}
+.scr img{position:absolute;left:0;top:0;width:100%;opacity:0}
+.cap{top:250px;font-size:66px;line-height:1.35}
+#lg{position:absolute;left:40px;top:180px;width:1000px;height:1000px;background:url(logo-official.png) center/contain no-repeat;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(ellipse 50% 40% at 50% 50%,#000 60%,transparent 100%);opacity:0}
+#q{top:1060px;font-size:100px}
+#wa{position:absolute;left:50%;top:1290px;transform:translateX(-50%);display:flex;align-items:center;gap:26px;padding:26px 56px;border-radius:80px;background:#16a34a;box-shadow:0 20px 70px rgba(22,163,74,.45);opacity:0;white-space:nowrap}
+#wa b{font-size:62px;font-weight:900;direction:ltr;color:#fff}
+#wa span{font-size:46px;font-weight:800;color:#dcfce7}
+#hd{top:1500px;font-size:56px;color:#c084fc;direction:ltr}
+</style></head><body>
+<div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+<div class="t" id="h1">عندك محل؟ 👀</div>
+<div class="t" id="h2">شو رأيك يصير إلك<br><span class="gr">تطبيق خاص فيك؟</span>📱</div>
+<div id="pill">✨ من أعمالنا</div>
+<div id="zic"></div>
+<div class="t" id="zt"><span class="gr">تطبيق بصريات زين</span></div>
+<div class="t cap" id="c0">كتالوج نظارات مرتّب<br><span class="gr">طبية · شمسية · عدسات</span></div>
+<div class="t cap" id="c1">عرض ثلاثي الأبعاد<br><span class="gr">دوّرها بإصبعك</span> 🔄</div>
+<div class="t cap" id="c2">جرّب النظارة على صورتك<br><span class="gr">قبل ما تشتري</span> 😎</div>
+<div class="t cap" id="c3">حجز فحص نظر، إشعارات<br><span class="gr">ووضع ليلي</span> 🌙</div>
+<div class="t cap" id="c4">وكل طرق التواصل<br><span class="gr">بكبسة وحدة</span> 📞</div>
+<div id="ph"><div class="scr">
+<img id="i_s1" src="s1.jpg"><img id="i_s4" src="s4.jpg">
+<img id="r0" src="rot0.jpg"><img id="r1" src="rot1.jpg"><img id="r2" src="rot2.jpg"><img id="r3" src="rot3.jpg"><img id="r4" src="rot4.jpg"><img id="r5" src="rot5.jpg"><img id="r6" src="rot6.jpg"><img id="r7" src="rot7.jpg"><img id="r8" src="rot8.jpg"><img id="r9" src="rot9.jpg">
+<img id="i_s6" src="s6.jpg"><img id="i_about" src="about.jpg"><img id="i_contact" src="contact.jpg">
+</div></div>
+<div id="lg"></div>
+<div class="t" id="q"><span class="gr">بدك تطبيق لمحلّك؟</span></div>
+<div id="wa"><span>واتساب</span><b>+970 567 191 098</b></div>
+<div class="t" id="hd">@nexa.ryx</div>
+<script>
+const E=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, C=(t,a,b)=>Math.min(1,Math.max(0,(t-a)/(b-a)));
+function win(t,a,b,fi=.35,fo=.3){return Math.min(E(C(t,a,a+fi)),1-E(C(t,b-fo,b)))}
+const $=id=>document.getElementById(id);
+function st(id,o,tr){const e=$(id);e.style.opacity=o;if(tr!==undefined)e.style.transform=tr}
+const up=(t,a,d=40)=>`translateY(${(1-E(C(t,a,a+.4)))*d}px)`;
+window.setT=function(t){
+ $('g1').style.opacity=.3+.12*Math.sin(t*1.3);
+ st('h1',win(t,0,2.7,.3),up(t,0)+` scale(${.9+.1*E(C(t,0,.4))})`);
+ st('h2',win(t,.7,2.7,.35),up(t,.7));
+ st('pill',win(t,2.7,4.8,.3),`translateX(-50%) `+up(t,2.7,30));
+ st('zic',win(t,2.9,4.8,.4),`scale(${.6+.4*E(C(t,2.9,3.4))}) rotate(${(1-E(C(t,2.9,3.4)))*-12}deg)`);
+ st('zt',win(t,3.2,4.8,.4),up(t,3.2));
+ $('g2').style.opacity=.3*win(t,2.7,4.9,.4,.4);
+ // phone 4.8-21
+ $('ph').style.opacity=win(t,4.8,21.2,.5,.5); $('ph').style.transform=`translateY(${(1-E(C(t,4.8,5.5)))*360+Math.sin(t*1.3)*6}px)`;
+ const S=[['i_s1',4.8,6.6],['i_s4',6.6,8.4],['i_s6',12.6,16.2],['i_about',16.2,18.9],['i_contact',18.9,21.2]];
+ S.forEach(([id,a,b])=>{$(id).style.opacity=(t>=a-.2&&t<b)?Math.min(C(t,a-.2,a+.05),1):0; $(id).style.zIndex=1});
+ // rotation 8.4-12.6 ping-pong
+ let ri=-1; if(t>=8.4&&t<12.6){const k=Math.floor((t-8.4)/.14)%18; ri=k<10?k:18-k;}
+ for(let i=0;i<10;i++){$('r'+i).style.opacity=i===ri?1:0; $('r'+i).style.zIndex=2}
+ if(t>=8.2&&t<8.4)$('r0').style.opacity=C(t,8.2,8.4);
+ const caps=[['c0',5.0,8.4],['c1',8.4,12.6],['c2',12.6,16.2],['c3',16.2,18.9],['c4',18.9,21.2]];
+ caps.forEach(([id,a,b])=>st(id,win(t,a,b,.3,.25),up(t,a,30)));
+ // finale
+ st('lg',win(t,21.3,26,.8,.01),`scale(${.92+.08*E(C(t,21.3,22.3))})`);
+ st('q',win(t,22.2,26,.45,.01),up(t,22.2));
+ st('wa',win(t,22.8,26,.45,.01),`translateX(-50%) scale(${.8+.2*E(C(t,22.8,23.2))+.02*Math.sin(t*6)*C(t,23.2,23.6)})`);
+ st('hd',win(t,23.4,26,.45,.01),'');
+};
+setT(0);
+</script></body></html>
