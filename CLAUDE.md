@@ -79,3 +79,4 @@ Content plan doc: https://claude.ai/artifact/DyqThzD4uM3YuyzWbqWnNG
 - 2027-01-01: Portfolio piece "من أعمالنا": Zain Optics app (client app by NEXA, zain.nexa-ps.com). 26s reel with music (`posts/2027-01-01-zain-reel.mp4`) + story (`posts/2027-01-01-zain-story.png`), sources `design/zain/` (screens captured from repo hawwil/zain with demo catalogue). CTA: NEXA WhatsApp +970 567 191 098. Also added to nexa-ps.com apps section as client work, with short APK link nexa-ps.com/zain.
 - 2027-01-01: Zain reel v2 (`posts/2027-01-01-zain-reel-v2.mp4`): opens with the real app splash + real home screen the owner sent. Owner asked for this one WITHOUT sound (one-off exception; he adds music in Instagram himself).
 - 2027-01-01: Zain story v2 (`posts/2027-01-01-zain-story-v2.png`, `design/zain/story2.html`): real home screen + try-on, softer logo mask.
+- 2027-01-01: Zain story v3 (`posts/2027-01-01-zain-story-v3.png`): owner's two real screens (splash + home) in the phones.
